@@ -47,8 +47,6 @@ public class BioBuzzRobot implements IRobot {
 
     @Override
     public void Initialize(boolean forAutonomous, Pose startingPose) {
-        _state = RobotState.Driving;
-
         _mecanumDriveTrain = new MecanumDriveTrain(_hardwareMap);
         _shooter = new Shooter(_hardwareMap);
 
@@ -79,6 +77,9 @@ public class BioBuzzRobot implements IRobot {
         _ramp = new Ramp(_hardwareMap);
         _camera = new HuskyLensCamera(_hardwareMap);
 
+        _state = null;
+        setState(RobotState.Driving);
+
         if (!forAutonomous) {
             _automated = false;
         }
@@ -92,21 +93,20 @@ public class BioBuzzRobot implements IRobot {
     @Override
     public void handleState(){
         switch(_state){
-            case  Driving:
+            case Driving:
                 _intake.stop();
-                _shooter.setRPM(0);
-                _shooter.setPower(0);
+                _shooter.stop();
                 _shooter.setHood(ShooterConstants.POSITION_1);
                 _ramp.closeGate();
                 _ramp.unkick();
                 break;
             case Shooting:
                 _intake.stop();
+                _shooter.setHood(ShooterConstants.POSITION_1);
                 break;
 
             case Intake:
-                _shooter.setRPM(0);
-                _shooter.setPower(0);
+                _shooter.stop();
                 _ramp.closeGate();
                 _intake.start();
                 _ramp.unkick();
@@ -144,7 +144,10 @@ public class BioBuzzRobot implements IRobot {
     @Override
     public void setState(RobotState state)
     {
-        _state = state;
+        if (_state != state) {
+            _state = state;
+            handleState();
+        }
     }
 
     @Override

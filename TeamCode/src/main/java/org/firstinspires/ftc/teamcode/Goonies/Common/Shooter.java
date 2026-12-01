@@ -14,9 +14,9 @@ public class Shooter implements IShooter {
         flyWheel = hwMap.get(DcMotorEx.class, "shooter");
         flyWheel.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
         flyWheel.setDirection(DcMotorSimple.Direction.FORWARD);
+        flyWheel.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
 
         hoodControl = hwMap.get(Servo.class, "hood");
-        hoodControl.setPosition(ShooterConstants.POSITION_4+0.1);
         hoodControl.setPosition(ShooterConstants.POSITION_3);
     }
 
@@ -37,10 +37,15 @@ public class Shooter implements IShooter {
 
     public void setRPM(double targetRPM){
         //call this every loop
+        if (targetRPM <= 0) {
+            stop();
+            return;
+        }
+
         double error = targetRPM - getRPM();
         double feedForward = (ShooterConstants.kV * targetRPM) + ShooterConstants.kS;
         double feedBack = error * ShooterConstants.kP;
-        double power = feedForward + feedBack;
+        double power = Math.max(0.0, Math.min(1.0, feedForward + feedBack));
 
         setPower(power);
     }

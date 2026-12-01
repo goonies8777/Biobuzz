@@ -85,6 +85,35 @@ public class HuskyLensCamera implements ICamera {
     }
 
     @Override
+    public boolean hasAnyTarget(int... ids) {
+        return getFirstMatchingBlock(ids) != null;
+    }
+
+    @Override
+    public HuskyLens.Block getFirstMatchingBlock(int... ids) {
+        return findFirstMatchingBlock(getBlocks(), ids);
+    }
+
+    public static HuskyLens.Block findFirstMatchingBlock(HuskyLens.Block[] blocks, int... ids) {
+        if (blocks == null || ids == null || ids.length == 0) {
+            return null;
+        }
+
+        for (HuskyLens.Block block : blocks) {
+            if (block == null) {
+                continue;
+            }
+            for (int id : ids) {
+                if (block.id == id) {
+                    return block;
+                }
+            }
+        }
+
+        return null;
+    }
+
+    @Override
     public double getHorizontalOffset(HuskyLens.Block block) {
         if (block == null) {
             return 0.0;

@@ -7,7 +7,7 @@ import org.firstinspires.ftc.teamcode.Goonies.Autonomous.IAutonomousDriveTrain;
 import org.firstinspires.ftc.teamcode.Goonies.Common.IRobot;
 import org.firstinspires.ftc.teamcode.Goonies.Common.MecanumDriveTrain;
 
-@Autonomous(name="Pollenator: Garden Park", group="Goonies", preselectTeleOp="Pollenator300")
+@Autonomous(name="Pollenator: Garden Park", group="Goonies")
 public class Biobuzz_GardenSide_Park extends LinearOpMode {
     IRobot _robot;
 
@@ -33,12 +33,12 @@ public class Biobuzz_GardenSide_Park extends LinearOpMode {
         waitForStart();
 
         IAutonomousDriveTrain driveTrain = (IAutonomousDriveTrain)_robot.getDriveTrain();
-        driveTrain.driveForwardForMilliseconds(1000);
+        driveTrain.driveForwardForMilliseconds(1000, this::opModeIsActive);
 
-        driveTrain.strafeLeftForMilliseconds(2000);
+        driveTrain.strafeLeftForMilliseconds(2000, this::opModeIsActive);
 
-        driveTrain.driveForwardForMilliseconds(2500);
+        driveTrain.driveForwardForMilliseconds(2500, this::opModeIsActive);
 
-        driveTrain.strafeLeftForMilliseconds(700);
+        driveTrain.strafeLeftForMilliseconds(700, this::opModeIsActive);
     }
 }

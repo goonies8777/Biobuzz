@@ -12,6 +12,7 @@ import com.seattlesolvers.solverslib.util.Timing;
 import org.firstinspires.ftc.teamcode.Goonies.Autonomous.IAutonomousDriveTrain;
 
 import java.util.concurrent.TimeUnit;
+import java.util.function.BooleanSupplier;
 
 public class MecanumDriveTrain implements IDriveTrain, IAutonomousDriveTrain {
     DcMotor _leftFront;
@@ -95,93 +96,86 @@ public class MecanumDriveTrain implements IDriveTrain, IAutonomousDriveTrain {
         return _robotDrive;
     }
 
-    public void driveForwardForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
+    private void driveForMilliseconds(double lf, double lb, double rf, double rb, int milliseconds, BooleanSupplier isActive) {
+        if (milliseconds <= 0 || !isActive.getAsBoolean()) {
+            setPower(0);
+            return;
+        }
 
+        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
+        setPower(lf, lb, rf, rb);
         timer.start();
 
-        while(!timer.done()) {
-            setPower(RobotConstants.DRIVE_SPEED);
+        while (!timer.done() && isActive.getAsBoolean() && !Thread.currentThread().isInterrupted()) {
+            // Wait until duration elapses or OpMode stops
         }
 
         setPower(0);
     }
 
     @Override
-    public void driveBackwardForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
-
-        timer.start();
-
-        while(!timer.done()) {
-            setPower(-RobotConstants.DRIVE_SPEED);
-        }
-
-        setPower(0);
+    public void driveForwardForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                milliseconds,
+                isActive);
     }
 
     @Override
-    public void driveLeftForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
-
-        timer.start();
-
-        while(!timer.done()) {
-            setPower(
-                    -RobotConstants.TURN_SPEED,
-                    -RobotConstants.TURN_SPEED,
-                    RobotConstants.TURN_SPEED,
-                    RobotConstants.TURN_SPEED);
-        }
-
-        setPower(0);
+    public void driveBackwardForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                -RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                milliseconds,
+                isActive);
     }
 
     @Override
-    public void driveRightForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
-
-        timer.start();
-
-        while(!timer.done()) {
-            setPower(
-                    RobotConstants.TURN_SPEED,
-                    RobotConstants.TURN_SPEED,
-                    -RobotConstants.TURN_SPEED,
-                    -RobotConstants.TURN_SPEED);
-        }
-        setPower(0);
+    public void driveLeftForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                -RobotConstants.TURN_SPEED,
+                -RobotConstants.TURN_SPEED,
+                RobotConstants.TURN_SPEED,
+                RobotConstants.TURN_SPEED,
+                milliseconds,
+                isActive);
     }
 
     @Override
-    public void strafeRightForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
-
-        timer.start();
-
-        while(!timer.done()) {
-            setPower(
-                    RobotConstants.DRIVE_SPEED,
-                    -RobotConstants.DRIVE_SPEED,
-                    -RobotConstants.DRIVE_SPEED,
-                    RobotConstants.DRIVE_SPEED);
-        }
-        setPower(0);
+    public void driveRightForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                RobotConstants.TURN_SPEED,
+                RobotConstants.TURN_SPEED,
+                -RobotConstants.TURN_SPEED,
+                -RobotConstants.TURN_SPEED,
+                milliseconds,
+                isActive);
     }
 
     @Override
-    public void strafeLeftForMilliseconds(int milliseconds){
-        Timing.Timer timer = new Timing.Timer(milliseconds, TimeUnit.MILLISECONDS);
+    public void strafeRightForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                milliseconds,
+                isActive);
+    }
 
-        timer.start();
-
-        while(!timer.done()) {
-            setPower(
-                    -RobotConstants.DRIVE_SPEED,
-                    RobotConstants.DRIVE_SPEED,
-                    RobotConstants.DRIVE_SPEED,
-                    -RobotConstants.DRIVE_SPEED);
-        }
-        setPower(0);
+    @Override
+    public void strafeLeftForMilliseconds(int milliseconds, BooleanSupplier isActive){
+        driveForMilliseconds(
+                -RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                RobotConstants.DRIVE_SPEED,
+                -RobotConstants.DRIVE_SPEED,
+                milliseconds,
+                isActive);
     }
 }

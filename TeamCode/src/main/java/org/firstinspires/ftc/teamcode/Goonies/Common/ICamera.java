@@ -18,6 +18,8 @@ public interface ICamera {
 
     boolean hasTarget();
     boolean hasTarget(int id);
+    boolean hasAnyTarget(int... ids);
+    HuskyLens.Block getFirstMatchingBlock(int... ids);
 
     double getHorizontalOffset(HuskyLens.Block block);
 }

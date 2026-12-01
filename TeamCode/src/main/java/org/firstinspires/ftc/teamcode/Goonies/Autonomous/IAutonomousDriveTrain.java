@@ -1,10 +1,12 @@
 package org.firstinspires.ftc.teamcode.Goonies.Autonomous;
 
+import java.util.function.BooleanSupplier;
+
 public interface IAutonomousDriveTrain {
-    void driveForwardForMilliseconds(int milliseconds);
-    void driveBackwardForMilliseconds(int milliseconds);
-    void driveLeftForMilliseconds(int milliseconds);
-    void driveRightForMilliseconds(int milliseconds);
-    void strafeRightForMilliseconds(int milliseconds);
-    void strafeLeftForMilliseconds(int milliseconds);
+    void driveForwardForMilliseconds(int milliseconds, BooleanSupplier isActive);
+    void driveBackwardForMilliseconds(int milliseconds, BooleanSupplier isActive);
+    void driveLeftForMilliseconds(int milliseconds, BooleanSupplier isActive);
+    void driveRightForMilliseconds(int milliseconds, BooleanSupplier isActive);
+    void strafeRightForMilliseconds(int milliseconds, BooleanSupplier isActive);
+    void strafeLeftForMilliseconds(int milliseconds, BooleanSupplier isActive);
 }

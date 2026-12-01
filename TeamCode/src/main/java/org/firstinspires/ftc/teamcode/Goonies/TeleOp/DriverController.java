@@ -3,11 +3,13 @@ package org.firstinspires.ftc.teamcode.Goonies.TeleOp;
 import com.seattlesolvers.solverslib.drivebase.MecanumDrive;
 import com.seattlesolvers.solverslib.drivebase.RobotDrive;
 import com.seattlesolvers.solverslib.gamepad.GamepadEx;
+import com.seattlesolvers.solverslib.gamepad.GamepadKeys;
 
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.YawPitchRollAngles;
 import org.firstinspires.ftc.teamcode.Goonies.Common.DriveMode;
 import org.firstinspires.ftc.teamcode.Goonies.Common.IRobot;
+import org.firstinspires.ftc.teamcode.Goonies.Common.RobotState;
 
 public class DriverController implements IController {
 
@@ -55,13 +57,28 @@ public class DriverController implements IController {
         double rFront = power * sin/max - turn;
         double rBack = power * cos/max - turn;
 
-        if (power + Math.abs(turn) > 1){
-            lFront  /= power + turn;
-            lBack  /= power + turn;
-            rFront  /= power + turn;
-            rBack  /= power + turn;
+        double maxMotorPower = Math.max(
+                Math.max(Math.abs(lFront), Math.abs(lBack)),
+                Math.max(Math.abs(rFront), Math.abs(rBack))
+        );
+
+        if (maxMotorPower > 1.0){
+            lFront /= maxMotorPower;
+            lBack /= maxMotorPower;
+            rFront /= maxMotorPower;
+            rBack /= maxMotorPower;
         }
 
         _robot.getDriveTrain().setPower(lFront, lBack, rFront, rBack);
+
+        if (_robot.getState() == RobotState.Intake && _gamePad.getButton(GamepadKeys.Button.X))
+        {
+            _robot.getIntake().flowerDown();
+        }
+
+        if (_robot.getState() == RobotState.Intake && _gamePad.getButton(GamepadKeys.Button.Y))
+        {
+            _robot.getIntake().flowerUp();
+        }
     }
 }
