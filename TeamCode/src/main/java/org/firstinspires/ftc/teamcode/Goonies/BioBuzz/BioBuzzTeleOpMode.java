@@ -31,7 +31,7 @@ public abstract class BioBuzzTeleOpMode extends LinearOpMode {
     public void runOpMode() {
         _robot = new BioBuzzRobot(hardwareMap);
 
-        Pose startingPose = new Pose(0, Math.toRadians(0));
+        Pose startingPose = new Pose(0, 0, Math.toRadians(0));
         AllianceColor alliance = getAllianceColor();
         int[] targetTagIds = CameraConstants.getAllHiveTagIds(alliance);
 
@@ -73,6 +73,8 @@ public abstract class BioBuzzTeleOpMode extends LinearOpMode {
             return;
         }
 
+        _robot.getDriveTrain().setPose(startingPose);
+
         if (_driverController != null || _operatorController != null) {
             // run until the end of the match (driver presses STOP)
             while (opModeIsActive()) {
@@ -98,10 +100,19 @@ public abstract class BioBuzzTeleOpMode extends LinearOpMode {
                         ? "YES (ID " + _operatorController.getLastDetectedTagId() + ")"
                         : "NO";
 
+                Pose pose = _robot.getDriveTrain().getPose();
+                boolean holdingPosition = _robot.getDriveTrain().getFollower() != null
+                        && _robot.getDriveTrain().getFollower().holding();
+
                 telemetry.addData("Alliance", alliance);
                 telemetry.addData("Robot State", stateStatus);
+                telemetry.addData("Hold Position", holdingPosition ? "ACTIVE" : "OFF");
                 telemetry.addData("Gate", gateStatus);
                 telemetry.addData("Hive Tag", tagStatus);
+                if (pose != null) {
+                    telemetry.addData("Pose", "X: %.2f, Y: %.2f, H: %.1f deg",
+                            pose.x(), pose.y(), Math.toDegrees(pose.heading()));
+                }
                 telemetry.addData("Current RPM", _robot.getShooter().getRPM());
                 telemetry.addData("Hood Position", _robot.getShooter().getHood());
                 telemetry.update();

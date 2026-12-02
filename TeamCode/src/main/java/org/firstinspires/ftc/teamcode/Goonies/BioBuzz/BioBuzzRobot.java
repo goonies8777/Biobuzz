@@ -48,6 +48,9 @@ public class BioBuzzRobot implements IRobot {
     @Override
     public void Initialize(boolean forAutonomous, Pose startingPose) {
         _mecanumDriveTrain = new MecanumDriveTrain(_hardwareMap);
+        if (startingPose != null) {
+            _mecanumDriveTrain.setStartingPose(startingPose);
+        }
         _shooter = new Shooter(_hardwareMap);
 
         _imu = _hardwareMap.get(IMU.class, "imu");

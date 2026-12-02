@@ -20,7 +20,7 @@ public abstract class Biobuzz_GardenSide_ShootPark extends LinearOpMode {
     private static final int DRIVE_BACK_MS = 500;
     private static final int FIRST_VOLLEY_BALL_COUNT = 3;
     private static final int FINAL_VOLLEY_BALL_COUNT = 1;
-    private static final long SHOOTER_SETTLE_WAIT_MS = 2000;
+    private static final long SHOOTER_SETTLE_WAIT_MS = 5000;
     private static final double TAG_CHECK_TIMEOUT_SECONDS = 0.5;
 
     IRobot _robot;

@@ -10,6 +10,7 @@ import com.seattlesolvers.solverslib.drivebase.RobotDrive;
 import com.seattlesolvers.solverslib.util.Timing;
 
 import org.firstinspires.ftc.teamcode.Goonies.Autonomous.IAutonomousDriveTrain;
+import org.firstinspires.ftc.teamcode.pedro.Constants;
 
 import java.util.concurrent.TimeUnit;
 import java.util.function.BooleanSupplier;
@@ -23,6 +24,7 @@ public class MecanumDriveTrain implements IDriveTrain, IAutonomousDriveTrain {
     DriveMode _driveMode;
 
     MecanumDrive _robotDrive;
+    private final Follower _follower;
 
     public MecanumDriveTrain(HardwareMap hardwareMap){
         _leftFront = hardwareMap.get(DcMotor.class, "leftFront");
@@ -45,6 +47,7 @@ public class MecanumDriveTrain implements IDriveTrain, IAutonomousDriveTrain {
         _rightFront.setDirection(DcMotorSimple.Direction.FORWARD);
         _rightBack.setDirection(DcMotorSimple.Direction.FORWARD);
 
+        _follower = Constants.create(hardwareMap);
         _driveMode = DriveMode.ROBOT_CENTRIC;
     }
 
@@ -60,22 +63,22 @@ public class MecanumDriveTrain implements IDriveTrain, IAutonomousDriveTrain {
 
     @Override
     public Follower getFollower() {
-        return null;
+        return _follower;
     }
 
     @Override
     public Pose getPose() {
-        return null;
+        return _follower.pose();
     }
 
     @Override
     public void setStartingPose(Pose startingPose) {
-
+        _follower.setPose(startingPose);
     }
 
     @Override
     public void setPose(Pose pose) {
-
+        _follower.setPose(pose);
     }
 
     @Override
