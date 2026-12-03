@@ -72,6 +72,7 @@ public abstract class Biobuzz_GardenSide_ShootPark extends LinearOpMode {
             _robot.getShooter().setHood(ShooterConstants.POSITION_1);
             _robot.getShooter().stop();
             driveTrain.driveBackwardForMilliseconds(DRIVE_BACK_MS, this::opModeIsActive);
+            waitMilliseconds(1000);
 
             if (!opModeIsActive()) {
                 return;
