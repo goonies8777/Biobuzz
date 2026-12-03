@@ -8,7 +8,7 @@ import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.Pose2D;
 
-@TeleOp(group = "Tuners", name = "Pinpoint Diagnostic")
+//@TeleOp(group = "Tuners", name = "Pinpoint Diagnostic")
 public class Pinpoint_Diagnostic extends OpMode {
     public static final String HARDWARE_NAME = "pinPoint";
 

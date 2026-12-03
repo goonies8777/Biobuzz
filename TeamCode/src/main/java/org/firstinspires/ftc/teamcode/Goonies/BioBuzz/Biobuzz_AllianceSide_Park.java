@@ -7,7 +7,7 @@ import org.firstinspires.ftc.teamcode.Goonies.Autonomous.IAutonomousDriveTrain;
 import org.firstinspires.ftc.teamcode.Goonies.Common.IRobot;
 import org.firstinspires.ftc.teamcode.Goonies.Common.MecanumDriveTrain;
 
-@Autonomous(name="Pollenator: Alliance Park", group="Goonies")
+@Autonomous(name="Pollenator: Alliance Park", group="Goonies - Backup")
 public class Biobuzz_AllianceSide_Park extends LinearOpMode {
     IRobot _robot;
 
