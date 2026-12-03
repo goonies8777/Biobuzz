@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FTC Team #8777 The Goonies — 2026-2027 BIOBUZZ Engineering Portfolio</title>
+<style>
+  @page {
+    size: 8.5in 11in;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e5e5e5;
+    font-family: "Liberation Sans", "DejaVu Sans", Arial, Helvetica, sans-serif;
+    color: #18181b;
+    font-size: 10pt;
+    line-height: 1.38;
+  }
+
+  :root {
+    --goonies-purple: #5b2c8e;
+    --goonies-purple-bright: #7b1fa2;
+    --goonies-purple-dark: #3b1763;
+    --goonies-lavender: #f4eef9;
+    --goonies-lavender-mid: #e6d8f3;
+    --goonies-border: #c9b2e0;
+    --ink: #18181b;
+    --muted: #4b5563;
+    --accent-gold: #d97706;
+    --accent-gold-bg: #fffbeb;
+    --accent-green: #15803d;
+    --accent-green-bg: #f0fdf4;
+    --accent-red: #b91c1c;
+    --accent-red-bg: #fef2f2;
+  }
+
+  .page {
+    width: 8.5in;
+    height: 11in;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    margin: 0 auto;
+  }
+
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* ==================== COVER PAGE ==================== */
+  .cover-page {
+    background: linear-gradient(155deg, #642c9e 0%, #4e227d 55%, #3a1660 100%);
+    color: #ffffff;
+    padding: 0.45in 0.52in 0.42in 0.52in;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .cover-bg-pattern {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: 0.14;
+    z-index: 0;
+  }
+
+  .cover-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+  }
+
+  .cover-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
+    padding-bottom: 8px;
+    font-size: 10pt;
+    letter-spacing: 0.4px;
+  }
+
+  .cover-season-pill {
+    background: #ffffff;
+    color: var(--goonies-purple-dark);
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 9.5pt;
+    letter-spacing: 0.5px;
+  }
+
+  .cover-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 10px;
+  }
+
+  .cover-title-block {
+    flex: 1.25;
+  }
+
+  .cover-team-title {
+    font-size: 40pt;
+    font-weight: 900;
+    line-height: 0.98;
+    margin: 0 0 8px 0;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+    text-shadow:
+      -2.5px -2.5px 0 #140822,
+       2.5px -2.5px 0 #140822,
+      -2.5px  2.5px 0 #140822,
+       2.5px  2.5px 0 #140822,
+       0px    4px   0 rgba(0,0,0,0.45);
+  }
+
+  .cover-school {
+    font-size: 11.5pt;
+    font-weight: 700;
+    color: #f3e8ff;
+    margin: 4px 0 6px 0;
+  }
+
+  .cover-motto-badge {
+    display: inline-block;
+    margin-top: 4px;
+    background: #140822;
+    border: 2px solid #facc15;
+    color: #fef08a;
+    font-weight: 800;
+    font-size: 12pt;
+    letter-spacing: 1px;
+    padding: 4px 14px;
+    border-radius: 6px;
+  }
+
+  .cover-emblem {
+    flex: 0.85;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cover-photo-slot {
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px dashed rgba(255, 255, 255, 0.72);
+    border-radius: 10px;
+    height: 2.35in;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 14px 24px;
+    margin: 10px 0;
+  }
+
+  .cover-photo-frame {
+    position: relative;
+    height: 2.55in;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 3px solid #ffffff;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36);
+    margin: 8px 0;
+    background: #140822;
+  }
+
+  .cover-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+    display: block;
+  }
+
+  .cover-photo-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(transparent, rgba(20, 8, 34, 0.88));
+    color: #fef08a;
+    font-size: 9pt;
+    font-weight: 700;
+    padding: 14px 12px 5px 12px;
+    text-align: center;
+    letter-spacing: 0.25px;
+  }
+
+  .photo-card {
+    border: 1.5px solid var(--goonies-border);
+    border-radius: 7px;
+    background: #ffffff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .photo-card img {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    object-fit: cover;
+    display: block;
+  }
+
+  .photo-card-caption {
+    background: #faf7fd;
+    border-top: 1px solid #e6d8f3;
+    padding: 4px 6px;
+    font-size: 8.3pt;
+    line-height: 1.24;
+    color: var(--goonies-purple-dark);
+    font-weight: 600;
+    text-align: center;
+  }
+
+  .cover-photo-slot strong {
+    font-size: 11pt;
+    color: #fef08a;
+    margin-bottom: 4px;
+  }
+
+  .cover-photo-slot span {
+    font-size: 10pt;
+    color: #f3e8ff;
+    max-width: 5.8in;
+  }
+
+  .cover-toc-card {
+    background: #ffffff;
+    color: var(--ink);
+    border-radius: 10px;
+    padding: 14px 18px;
+    border: 2px solid #2b1047;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  }
+
+  .cover-toc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--goonies-purple-bright);
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+  }
+
+  .cover-toc-header h2 {
+    margin: 0;
+    font-size: 14pt;
+    color: var(--goonies-purple-dark);
+    letter-spacing: 0.4px;
+  }
+
+  .cover-toc-header span {
+    font-size: 9.5pt;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 20px;
+  }
+
+  .toc-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+    border-bottom: 1px dotted #d4c3e6;
+    padding: 2.5px 0;
+    font-size: 9.8pt;
+  }
+
+  .toc-left {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .toc-pg {
+    font-weight: 800;
+    color: var(--goonies-purple-bright);
+    min-width: 18px;
+  }
+
+  .toc-title {
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .toc-award {
+    font-size: 8.5pt;
+    color: var(--goonies-purple);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .cover-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9.5pt;
+    color: #e9d5ff;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  /* ==================== CONTENT PAGES ==================== */
+  .content-page {
+    padding: 0.48in 0.56in 0.62in 0.56in;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page-top-num {
+    position: absolute;
+    top: 0.22in;
+    right: 0.56in;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: var(--goonies-purple);
+  }
+
+  .page-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2.5px solid var(--goonies-purple-bright);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+  }
+
+  .page-banner h1 {
+    margin: 0;
+    font-size: 16.5pt;
+    font-weight: 800;
+    color: var(--goonies-purple-bright);
+    letter-spacing: -0.2px;
+  }
+
+  .award-badge {
+    background: var(--goonies-lavender);
+    color: var(--goonies-purple-dark);
+    border: 1px solid var(--goonies-border);
+    font-size: 8.8pt;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  h2.section-heading {
+    margin: 9px 0 4px 0;
+    font-size: 12.5pt;
+    font-weight: 800;
+    color: var(--goonies-purple-bright);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  h2.section-heading::before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 14px;
+    background: var(--goonies-purple-bright);
+    border-radius: 2px;
+  }
+
+  h3.sub-heading {
+    margin: 6px 0 3px 0;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--goonies-purple-dark);
+  }
+
+  p {
+    margin: 0 0 6px 0;
+    text-align: left;
+  }
+
+  ul, ol {
+    margin: 3px 0 6px 0;
+    padding-left: 18px;
+  }
+
+  li {
+    margin-bottom: 3px;
+  }
+
+  code {
+    font-family: "DejaVu Sans Mono", "Liberation Mono", monospace;
+    font-size: 8.8pt;
+    background: #f3eff8;
+    color: #3b1763;
+    padding: 0.5px 3.5px;
+    border-radius: 3px;
+  }
+
+  th code {
+    background: rgba(255, 255, 255, 0.18);
+    color: #fef08a;
+  }
+
+  .roster-table th {
+    padding: 4px 6px;
+    font-size: 9.4pt;
+  }
+
+  .roster-table td {
+    padding: 2.8px 6px;
+    font-size: 9.2pt;
+    line-height: 1.2;
+  }
+
+  .roster-table code {
+    font-size: 8.4pt;
+  }
+
+  .compact-table th {
+    padding: 4px 6px;
+  }
+
+  .compact-table td {
+    padding: 3.5px 6px;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0 8px 0;
+    font-size: 9.6pt;
+    line-height: 1.28;
+  }
+
+  th {
+    background: var(--goonies-purple);
+    color: #ffffff;
+    font-weight: 700;
+    text-align: left;
+    padding: 5px 7px;
+    border: 1px solid var(--goonies-purple-dark);
+  }
+
+  td {
+    padding: 4.5px 7px;
+    border: 1px solid #d1c4e9;
+    vertical-align: top;
+  }
+
+  tr:nth-child(even) td {
+    background: #faf7fd;
+  }
+
+  .tag-selected {
+    display: inline-block;
+    background: var(--accent-green-bg);
+    color: var(--accent-green);
+    border: 1px solid #86efac;
+    font-weight: 800;
+    font-size: 8.5pt;
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+
+  .tag-rejected {
+    display: inline-block;
+    background: var(--accent-red-bg);
+    color: var(--accent-red);
+    border: 1px solid #fca5a5;
+    font-weight: 800;
+    font-size: 8.5pt;
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+
+  /* Callouts & Placeholders */
+  .callout-purple {
+    background: var(--goonies-lavender);
+    border-left: 4px solid var(--goonies-purple-bright);
+    border-radius: 0 6px 6px 0;
+    padding: 7px 10px;
+    margin: 6px 0 8px 0;
+  }
+
+  .callout-title {
+    font-weight: 800;
+    color: var(--goonies-purple-dark);
+    font-size: 9.8pt;
+    margin-bottom: 3px;
+  }
+
+  .todo-box {
+    background: #fffdf5;
+    border: 1.5px dashed #d97706;
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin: 5px 0 7px 0;
+    font-size: 9.6pt;
+  }
+
+  .todo-label {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    font-weight: 800;
+    font-size: 8.4pt;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-bottom: 3px;
+    letter-spacing: 0.3px;
+  }
+
+  .photo-placeholder {
+    background: #f8f5fc;
+    border: 1.5px dashed var(--goonies-purple-bright);
+    border-radius: 6px;
+    padding: 8px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--goonies-purple-dark);
+    font-size: 9.3pt;
+  }
+
+  .photo-placeholder strong {
+    font-size: 9.5pt;
+    margin-bottom: 2px;
+  }
+
+  /* Figures */
+  .figure-card {
+    border: 1.5px solid var(--goonies-border);
+    border-radius: 7px;
+    background: #ffffff;
+    padding: 6px 8px 5px 8px;
+    margin: 6px 0 8px 0;
+  }
+
+  .figure-caption {
+    font-size: 9pt;
+    color: var(--goonies-purple-dark);
+    font-weight: 700;
+    margin-top: 4px;
+    border-top: 1px solid #ece3f5;
+    padding-top: 3px;
+  }
+
+  /* Layout helpers */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .two-col-wide-left {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 12px;
+    align-items: stretch;
+  }
+
+  .three-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .math-box {
+    background: #f8f5fc;
+    border: 1.5px solid var(--goonies-border);
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin: 5px 0 7px 0;
+    font-size: 9.8pt;
+  }
+
+  .formula {
+    font-family: "DejaVu Serif", Georgia, serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--goonies-purple-dark);
+    text-align: center;
+    margin: 3px 0;
+  }
+
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 6px 0 8px 0;
+  }
+
+  .stat-card {
+    background: var(--goonies-lavender);
+    border: 1px solid var(--goonies-border);
+    border-radius: 6px;
+    padding: 5px 7px;
+    text-align: center;
+  }
+
+  .stat-val {
+    font-size: 13pt;
+    font-weight: 800;
+    color: var(--goonies-purple-dark);
+    line-height: 1.1;
+  }
+
+  .stat-lbl {
+    font-size: 8.5pt;
+    color: var(--muted);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .led-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 4px;
+    border: 1px solid rgba(0,0,0,0.3);
+  }
+
+  /* Page Footer — matches prior Goonies PDF style */
+  .page-footer {
+    position: absolute;
+    left: 0.56in;
+    right: 0.56in;
+    bottom: 0.25in;
+    border-top: 1.5px solid var(--goonies-border);
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9.5pt;
+    font-family: "Liberation Serif", Georgia, "Times New Roman", serif;
+    color: #27272a;
+  }
+
+  .endnote {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 9.2pt;
+    font-style: italic;
+    color: var(--muted);
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================================================================== -->
+<!-- COVER PAGE (Rule A201.A — 1 Page, Excluded from 15-Page Content Limit) -->
+<!-- ===================================================================== -->
+<div class="page cover-page">
+  <!-- Subtle diagonal repeating Core Values pattern inspired by original cover -->
+  <div class="cover-bg-pattern">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="gooniesWords" width="340" height="220" patternUnits="userSpaceOnUse" patternTransform="rotate(-42)">
+          <text x="0" y="34" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="22">Outreach  •  Innovate  •  Inspire</text>
+          <text x="30" y="88" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="22">Gracious Professionalism  •  Impact</text>
+          <text x="10" y="142" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="22">Inspire  •  Outreach  •  Innovate</text>
+          <text x="45" y="196" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="22">Impact  •  Gracious Professionalism</text>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#gooniesWords)"/>
+    </svg>
+  </div>
+
+  <div class="cover-content">
+    <div class="cover-top-bar">
+      <div><strong>2026–2027 <em>FIRST</em>&reg; Tech Challenge</strong> &nbsp;|&nbsp; <em>BIOBUZZ</em>&trade; Presented by RTX</div>
+      <div class="cover-season-pill">ENGINEERING PORTFOLIO</div>
+    </div>
+
+    <div class="cover-hero">
+      <div class="cover-title-block">
+        <div class="cover-team-title">TEAM 8777<br>THE GOONIES</div>
+        <div class="cover-school">Brownstown Middle School &bull; Woodhaven-Brownstown School District (Michigan)</div>
+        <div class="cover-motto-badge">&ldquo;NEVER SAY DIE!&rdquo;</div>
+      </div>
+
+      <!-- Official Goonies #8777 Logo (from goonies8777.com) -->
+      <div class="cover-emblem">
+        <img src="photos/goonies_logo.png" alt="The Goonies 8777 Official Skull and Crossed Wrenches Logo" style="width:205px; height:auto; display:block; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.45));">
+      </div>
+    </div>
+
+    <!-- Hero Team + Robot Photo -->
+    <div class="cover-photo-frame">
+      <img src="photos/cover_team_hero.jpg" alt="FTC Team 8777 The Goonies with The Pollenator 300 at Southgate Qualifier">
+      <div class="cover-photo-caption">Team #8777 &mdash; The Goonies &amp; <em>The Pollenator 300</em> at the Southgate Qualifier (Nov. 7, 2026)</div>
+    </div>
+
+    <!-- Table of Contents Card (Permitted on Cover Page per Rule A201.A) -->
+    <div class="cover-toc-card">
+      <div class="cover-toc-header">
+        <h2>Table of Contents</h2>
+        <span>11 Content Pages &bull; Rule A201 Compliant</span>
+      </div>
+      <div class="toc-grid">
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">1</span><span class="toc-title">The Goonies #8777: Overview &amp; Goals</span></div><span class="toc-award">Inspire / Connect</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">7</span><span class="toc-title">Frontspin Shooting Mechanism</span></div><span class="toc-award">Think / Innovate</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">2</span><span class="toc-title">99h Grant Advocacy &amp; FTC Bootcamp</span></div><span class="toc-award">Reach / Inspire</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">8</span><span class="toc-title">Custom Fabrication &amp; 3D Printing</span></div><span class="toc-award">Design / Connect</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">3</span><span class="toc-title">Mentorship, Industry &amp; Sustainability</span></div><span class="toc-award">Connect / Sustain</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">9</span><span class="toc-title">Control Systems: Odometry &amp; TeleOp</span></div><span class="toc-award">Control</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">4</span><span class="toc-title">BIOBUZZ Strategy &amp; Design Process</span></div><span class="toc-award">Think / Design</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">10</span><span class="toc-title">Vision &amp; 30-Second Autonomous</span></div><span class="toc-award">Control / Think</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">5</span><span class="toc-title">The Pollenator 300 Architecture</span></div><span class="toc-award">Design / Innovate</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">11</span><span class="toc-title">Scouting &amp; Alliance Strategy</span></div><span class="toc-award">Sustain / Design</span></div>
+        <div class="toc-row"><div class="toc-left"><span class="toc-pg">6</span><span class="toc-title">Subsystem: Intake &amp; Transfer Ramp</span></div><span class="toc-award">Think / Innovate</span></div>
+        <div class="toc-row" style="border-bottom:none;"><div class="toc-left"><span class="toc-pg">&bull;</span><span class="toc-title" style="color:#5b2c8e;">Robot: <em>The Pollenator 300</em></span></div><span class="toc-award">2026–2027</span></div>
+      </div>
+    </div>
+
+    <div class="cover-footer">
+      <div>The Goonies #8777 &bull; Brownstown Middle School</div>
+      <div>Cover Page (Rule A201.A)</div>
+      <div>2026–2027 Season</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 1: TEAM OVERVIEW, LEADERSHIP & SEASON GOALS                       -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">1</div>
+  <div class="page-banner">
+    <h1>The Goonies, Team #8777</h1>
+    <span class="award-badge">Inspire &bull; Connect &bull; Sustain</span>
+  </div>
+
+  <p>Our team from <strong>Brownstown Middle School</strong> consists of <strong>10 student members, 2 coaches, and 4 high school student mentors</strong>. We are one of <strong>14 robotics teams</strong> in the Woodhaven-Brownstown School District and serve as the vital next step up from elementary <em>FIRST</em>&reg; LEGO&reg; League (FLL) toward our district&rsquo;s high school <em>FIRST</em>&reg; Robotics Competition (FRC) team. Our team motto is <strong>&ldquo;Never Say Die!&rdquo;</strong>&mdash;guiding our hands-on iteration, student-led problem solving, and <em>Gracious Professionalism</em>&reg; in everything we build and do.</p>
+
+  <div class="stat-strip" style="margin:4px 0 6px 0;">
+    <div class="stat-card" style="padding:4px 6px;"><div class="stat-val" style="font-size:12pt;">10</div><div class="stat-lbl">Middle School Members</div></div>
+    <div class="stat-card" style="padding:4px 6px;"><div class="stat-val" style="font-size:12pt;">4</div><div class="stat-lbl">HS Alumni Mentors</div></div>
+    <div class="stat-card" style="padding:4px 6px;"><div class="stat-val" style="font-size:12pt;">14</div><div class="stat-lbl">District FIRST Teams</div></div>
+    <div class="stat-card" style="padding:4px 6px;"><div class="stat-val" style="font-size:12pt;">$800</div><div class="stat-lbl">Annual Fundraiser</div></div>
+  </div>
+
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Team Roster &amp; Leadership Structure</h2>
+  <div class="todo-box" style="margin:2px 0 5px 0; padding:3.5px 8px; font-size:9.3pt;">
+    <span class="todo-label" style="margin-bottom:0; margin-right:6px;">TEAM TO COMPLETE &mdash; RULE A201 PRIVACY</span>
+    Fill in all 10 student members using <strong>first name and last initial only</strong> (never full names).
+  </div>
+
+  <table class="roster-table" style="margin:4px 0 6px 0;">
+    <thead>
+      <tr>
+        <th style="width:20%;">Student (First, Init.)</th>
+        <th style="width:11%;">Grade</th>
+        <th style="width:27%;">Primary Sub-Team / Role</th>
+        <th style="width:42%;">Key Season Responsibilities</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Mechanical / Intake]</code></td><td><code>[3-gear intake, dual-plate mounting]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Shooter &amp; CAD Lead]</code></td><td><code>[Frontspin hood cut, 3D-printed housings]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Controls &amp; Vision]</code></td><td><code>[HuskyLens AprilTags, Pinpoint odometry]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Outreach &amp; Business]</code></td><td><code>[99h Grant emails, raffle tracking]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[3D Print / Fab]</code></td><td><code>[Bumpers, spacers, engraved nametags]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Drive Team / Driver]</code></td><td><code>[Mecanum drive, pose-hold, Auto setup]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Drive / Operator]</code></td><td><code>[State machine, hood presets, override]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Scouting / Strategy]</code></td><td><code>[4-phase scouting, alliance selection]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Hardware / Wiring]</code></td><td><code>[Zip-tie routing, quick pit repairs]</code></td></tr>
+      <tr><td><code>[First L.]</code></td><td><code>[7th/8th]</code></td><td><code>[Bootcamp / FLL]</code></td><td><code>[FLL mentoring, Bootcamp coaching]</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Season Learning Goals &amp; Skill Development Plan</h2>
+  <div class="callout-purple" style="padding:6px 10px; margin:3px 0 0 0; font-size:9.6pt; line-height:1.33;">
+    <ul style="margin:0; padding-left:16px;">
+      <li style="margin-bottom:3px;"><strong>Goal 1 &mdash; 3D Printing &amp; CAD Sustainability:</strong> Train incoming members to model and print functional parts so additive manufacturing is passed down each season. &rarr; <em>Steps Taken:</em> Weekly shop sessions with a high school alumni mentor; modeled shapes &amp; custom engravings before printing shooter housings, bumpers, and intake spacers.</li>
+      <li style="margin-bottom:3px;"><strong>Goal 2 &mdash; Closed-Loop Controls, Odometry &amp; Vision:</strong> Move beyond timed routines to modular, sensor-driven Java. &rarr; <em>Steps Taken:</em> Built <code>Shooter_kSTuner</code>/<code>kVTuner</code>/<code>kPTuner</code> and <code>Pinpoint_Diagnostic</code> to calibrate flywheel FF+P and Pinpoint odometry; integrated Pedro Pathing Foresight pose-hold, HuskyLens AprilTag interlocks, and dual-color LED state indicators.</li>
+      <li style="margin-bottom:0;"><strong>Goal 3 &mdash; 100% Member Participation in Outreach &amp; Advocacy:</strong> Build public speaking skills and ownership across the entire roster. &rarr; <em>Steps Taken:</em> Assigned every member 3+ local businesses to pitch individually for our basket raffle ($800 raised) and organized our statewide Section 99h grant advocacy email campaign.</li>
+    </ul>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 1</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 2: COMMUNITY OUTREACH & STEM ADVOCACY                             -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">2</div>
+  <div class="page-banner">
+    <h1>Community Outreach &amp; STEM Advocacy</h1>
+    <span class="award-badge">Reach &bull; Inspire</span>
+  </div>
+
+  <h2 class="section-heading">99h Grant Advocacy Email Campaign</h2>
+  <p>This year, we created a project which we call our <strong>99h Grant Advocacy Email Campaign</strong>. For this project, we emailed senators and representatives from all over Michigan and gave a brief explanation of the Section 99h grant and how it helps our team, then politely asked them to schedule a Zoom meeting with us to learn more about FTC Robotics. This project matters because the 99h funds have been threatened to be cut, causing teams all across Michigan to get less money for the materials they need and lose the ability to compete. This is really hurtful to teams across Michigan, especially because some representatives voting on these funds do not even know what this grant supports or how it impacts thousands of kids across Michigan.</p>
+  <p>This project has helped us learn a lot about how the 99h grant works and learn more about how we can advocate for our team and many others across Michigan! With this project, our goal is to help educate more representatives and senators about what FTC is and how important it is to us, so they know what they&rsquo;re voting for when the time comes, and so more teams in Michigan get funding to participate in FTC seasons. <strong>We ended up receiving a message from Representative Laurie Pohutsky and had a meeting with her on November 17th.</strong> We talked about robotics and the 99h grant in this meeting. We are planning to expand on this campaign through further seasons and make a new list of representatives based on who was elected.</p>
+
+  <div class="two-col" style="margin-bottom:8px;">
+    <div class="todo-box" style="margin:0;">
+      <span class="todo-label">TEAM TO COMPLETE &mdash; ADVOCACY METRICS</span>
+      <ul style="margin:3px 0 0 0; padding-left:16px;">
+        <li><strong>Legislators Contacted:</strong> <code>[#]</code> Senators &amp; <code>[#]</code> Representatives</li>
+        <li><strong>Responses Received:</strong> <code>[#]</code> legislative offices</li>
+        <li><strong>Meetings Held:</strong> 1 Zoom meeting with Rep. Laurie Pohutsky (Nov. 17)</li>
+      </ul>
+    </div>
+    <div class="photo-placeholder" style="min-height:1.1in;">
+      <strong>[PHOTO PLACEHOLDER &mdash; NOV. 17 ZOOM MEETING]</strong>
+      <span>Insert screenshot from our Nov. 17 meeting with Rep. Laurie Pohutsky discussing FTC robotics &amp; Michigan Section 99h funding.</span>
+    </div>
+  </div>
+
+  <h2 class="section-heading">Goonies FTC Training Bootcamp</h2>
+  <p>Every year in the springtime, our team hosts our annual <strong>Goonies FTC Training Bootcamp</strong> that has been running since 2023. At this bootcamp, we take 6th and 7th graders to our shop and split them into teams. Then we have them create a <em>simplified</em> robot to complete a challenge created by our returning members and go through a mock judging session and competition. The teams are led by mentors, who are our 7th-grade students on our team who are going into 8th grade the next school year.</p>
+  <p>Through this participation in our bootcamp, students gain more knowledge of the mechanical, business, and coding aspects of FTC. This bootcamp helps students see if robotics is for them and whether they want to continue. Another great aspect of our bootcamp is that we have a spike in interest in FTC, which helps the program in general. Students at our camp also learn the concept of <em>Gracious Professionalism</em>&reg;, which is a very useful skill when it comes to robotics. With our bootcamp, it matters to us because it gives more people the opportunity to try something new and make good memories. This camp solves our problem with not having high interest in robotics, which is key to growing <em>FIRST</em> in our district. With this aspect of our team, we have helped our community by getting more people involved in learning about STEM and robotics.</p>
+
+  <div class="two-col">
+    <div class="todo-box" style="margin:0;">
+      <span class="todo-label">TEAM TO COMPLETE &mdash; RECRUITMENT IMPACT</span>
+      <ul style="margin:3px 0 0 0; padding-left:16px;">
+        <li><strong>2026 Bootcamp Attendance:</strong> <code>[#]</code> 6th &amp; 7th graders participated</li>
+        <li><strong>Student Leaders:</strong> Mentored by <code>[#]</code> returning 7th-grade Goonies</li>
+        <li><strong>Conversion to FIRST:</strong> <code>[#]</code> attendees joined Team #8777 or other district FTC/FLL teams for 2026&ndash;2027</li>
+      </ul>
+    </div>
+    <div class="photo-placeholder" style="min-height:1.3in;">
+      <strong>[PHOTO PLACEHOLDER &mdash; FTC BOOTCAMP]</strong>
+      <span>Insert action photo of 6th/7th graders building or competing at the Goonies FTC Training Bootcamp + thumbnail of promotional flyer.</span>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 2</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 3: MENTORSHIP, INDUSTRY CONNECTIONS & SUSTAINABILITY              -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">3</div>
+  <div class="page-banner">
+    <h1>Mentorship, Industry Connections &amp; Sustainability</h1>
+    <span class="award-badge">Connect &bull; Sustain</span>
+  </div>
+
+  <h2 class="section-heading">Multi-Tiered Student Mentorship</h2>
+  <div class="two-col-wide-left" style="margin-bottom:6px;">
+    <div>
+      <p>On our team, we do something that not a lot of other teams do: have <strong>student mentors</strong>. We invite previous students who are now on our district&rsquo;s high school team to come to our workshop and teach new people how to build, code, 3D print, and handle business aspects. These mentors typically come to our competitions to support the team they mentored. This aspect of our team is great because it gives new members knowledge from people who know how to do the exact tasks our team is doing.</p>
+      <p style="margin-bottom:0;">With this increased knowledge, students from our team pay it forward by mentoring <strong>Woodhaven Upper Elementary&rsquo;s <em>FIRST</em> LEGO League (FLL) teams</strong> and hosting visiting FLL teams in our shop (including our December 2nd live robot demonstration)&mdash;completing a full Elementary &rarr; Middle School &rarr; High School STEM pipeline in our district.</p>
+    </div>
+    <div class="photo-card" style="height:1.95in;">
+      <img src="photos/fll_visit_demo.jpg" alt="Visiting FLL students watching The Pollenator 300 launch Pollen into the Red Hive" style="object-position: center 45%;">
+      <div class="photo-card-caption">Dec. 2 FLL Visit: Elementary FLL teams watch <em>The Pollenator 300</em> score Pollen mid-air into the Hive.</div>
+    </div>
+  </div>
+
+  <h2 class="section-heading">Meeting with a Litigator &amp; Professional Connections</h2>
+  <p>This season, we had a meeting with a <strong>litigator</strong> who is part of a law firm where one of our coaches works. During this meeting, we learned more about <strong>intellectual property</strong> and how to determine if something is copyright infringement or not okay to take&mdash;directly guiding how we credit open-source libraries, custom designs, and portfolio assets. <code>[Team: add any additional STEM engineers or technical sponsors visited this season.]</code></p>
+
+  <h2 class="section-heading">Goonies Annual Fundraiser ($800 Raised)</h2>
+  <p>This year, we participated in our <strong>second annual fundraiser</strong>. We started by brainstorming ideas for different baskets we could raffle off, then picked out local companies we could inform about robotics to request donations for the baskets. We did something new this year: <strong>we assigned each member of our team at least three businesses to reach out to individually</strong>. This gave everyone practice in public speaking and personal accountability. In the past, only one or two people did this, so having everyone step outside their comfort zone and speak to new people was a huge step up! This matters to us because it helped gather enough funds to sign up for competitions and buy parts while building crucial life skills. <strong>With this fundraiser, we raised $800!</strong></p>
+
+  <h2 class="section-heading">School Board Advocacy &amp; Season Sustainability Plan</h2>
+  <p>Every year, we attend one of our <strong>School Board meetings</strong> alongside our high school robotics team to present our season accomplishments, share future plans, and advocate for sustained district funding. We are scheduled to present at the district-wide board meeting on <strong>December 8th</strong>.</p>
+
+  <div class="two-col" style="margin-top:4px;">
+    <div class="todo-box" style="margin:0;">
+      <span class="todo-label">TEAM TO COMPLETE &mdash; PROJECT TRACKING</span>
+      <p style="margin:2px 0 0 0;"><strong>How We Measure &amp; Track Progress:</strong> <code>[e.g., Weekly build &amp; outreach checklist, shared fundraiser tracker spreadsheet, and pre-competition milestone reviews]</code></p>
+    </div>
+    <div class="todo-box" style="margin:0;">
+      <span class="todo-label">TEAM TO COMPLETE &mdash; 2026&ndash;2027 BUDGET SNAPSHOT</span>
+      <p style="margin:2px 0 0 0;"><strong>Income:</strong> $800 Raffle + <code>$[Grant/District/Sponsors]</code> = <strong><code>$[Total]</code></strong><br>
+      <strong>Expenses:</strong> <code>$[Registration]</code> + <code>$[Parts/Filament]</code> + <code>$[Outreach]</code> = <strong><code>$[Total]</code></strong></p>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 3</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 4: BIOBUZZ GAME STRATEGY & DESIGN PROCESS                         -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">4</div>
+  <div class="page-banner">
+    <h1><em>BIOBUZZ</em> Game Strategy &amp; Design Process</h1>
+    <span class="award-badge">Think &bull; Design</span>
+  </div>
+
+  <h2 class="section-heading">Kickoff Game Analysis &amp; &ldquo;Cheesy Points&rdquo; Board</h2>
+  <p>This season, we started by watching the official animation video for <em>BIOBUZZ</em> so we could learn how the game functions and every task required to score points. Next, we made a <strong>&ldquo;Cheesy Points&rdquo; Board</strong> to decide what we did and did not want on our robot&mdash;categorizing features into <em>Must-Have Core Functions</em>, <em>Extra Aspects</em>, and <em>Do Not Do</em>.</p>
+  <p>For example, this season we decided to <strong>focus on shooting Pollen into the Hive</strong> and intentionally did not focus on placing Pollen and Nectar into the perimeter Flowers. We decided shooting Pollen was our highest-value priority because an efficient shooter earns <strong>20 points per Hive Tip</strong> and unlocks <strong>Pollinator 1 &amp; 2 Ranking Points</strong> at 4 and 7 Tips (Manual TU11 Tables 10-2 &amp; 10-3), whereas Nectar cannot enter the 21.5-inch-tall Flowers until the final 60 seconds (Rule G410). This tradeoff shaped our entire robot: we invested our mechanical and software budget into a fast intake, gravity transfer ramp, and precision frontspin shooter while omitting a tall Flower lift.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:20%;">Scoring Task / Option</th>
+        <th style="width:27%;">Point &amp; RP Value (Tables 10-2 &amp; 10-3)</th>
+        <th style="width:17%;">Complexity</th>
+        <th style="width:18%;">Cycle / Match Impact</th>
+        <th style="width:18%;">Decision</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Hive Launching (Pollen)</strong></td>
+        <td>20 pts/Tip (Auto &amp; TeleOp) + 2 pts/ball left in Cell; Pollinator RPs at 4 &amp; 7 Tips</td>
+        <td>Medium (Intake + Ramp + Shooter)</td>
+        <td>0.5s spin-up + 1.0s/ball in Auto (4.5s for 4 balls); <code>[TeleOp cycle]</code></td>
+        <td><span class="tag-selected">SELECTED</span><br>Highest pts &amp; RP/sec</td>
+      </tr>
+      <tr>
+        <td><strong>Flower Placement (Nectar/Pollen)</strong></td>
+        <td>5 pts Bottom Nectar + 2 pts/element in owned Flower (last 60s only, G410)</td>
+        <td>High (21.5&quot; vertical lift/reach)</td>
+        <td>Restricted to final 60s; adds weight &amp; slows cycles</td>
+        <td><span class="tag-rejected">REJECTED</span><br>Hurts Hive speed</td>
+      </tr>
+      <tr>
+        <td><strong>Auto Leave &amp; Loading Zone Park</strong></td>
+        <td>3 pts Leave + 5 pts Auto Park + 5 pts TeleOp Park (16 pts alliance = Swarm RP)</td>
+        <td>Low (Mecanum + Pinpoint/Vision)</td>
+        <td>13 pts individual Leave + Park value</td>
+        <td><span class="tag-selected">SELECTED</span><br>Reliable RP support</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-heading">Our Iterative Engineering Process</h2>
+  <p>After selecting our strategy, we started with a prototype and improved little by little via trial and error. We addressed problems by factoring out every component that worked well, isolating the remaining failure modes, and fixing them one by one. After our first competition, we analyzed real match footage and failures to execute four major upgrades: <strong>front intake armor plates</strong>, <strong>rear frontspin hood conversion</strong>, <strong>Pinpoint odometry pods + IMU bump recovery</strong>, and <strong>HuskyLens AprilTag vision</strong>.</p>
+
+  <!-- FIG 1: Iterative Engineering Process & Post-Competition Upgrade Map -->
+  <div class="figure-card">
+    <svg width="100%" height="156" viewBox="0 0 720 156" xmlns="http://www.w3.org/2000/svg">
+      <!-- 4 Cycle Boxes -->
+      <rect x="8" y="10" width="155" height="62" rx="8" fill="#f4eef9" stroke="#7b1fa2" stroke-width="2"/>
+      <text x="85" y="29" text-anchor="middle" fill="#3b1763" font-size="11" font-weight="800">1. Analyze &amp; Prioritize</text>
+      <text x="85" y="45" text-anchor="middle" fill="#374151" font-size="9.5">Watch BIOBUZZ animation;</text>
+      <text x="85" y="58" text-anchor="middle" fill="#374151" font-size="9.5">build Cheesy Points board</text>
+
+      <polygon points="167,41 181,34 181,48" fill="#7b1fa2" transform="rotate(180 174 41)"/>
+
+      <rect x="187" y="10" width="155" height="62" rx="8" fill="#f4eef9" stroke="#7b1fa2" stroke-width="2"/>
+      <text x="264" y="29" text-anchor="middle" fill="#3b1763" font-size="11" font-weight="800">2. Prototype &amp; Test</text>
+      <text x="264" y="45" text-anchor="middle" fill="#374151" font-size="9.5">Test with 2.8&quot; Pollen;</text>
+      <text x="264" y="58" text-anchor="middle" fill="#374151" font-size="9.5">iterate gears &amp; mounts</text>
+
+      <polygon points="346,41 360,34 360,48" fill="#7b1fa2" transform="rotate(180 353 41)"/>
+
+      <rect x="366" y="10" width="155" height="62" rx="8" fill="#f4eef9" stroke="#7b1fa2" stroke-width="2"/>
+      <text x="443" y="29" text-anchor="middle" fill="#3b1763" font-size="11" font-weight="800">3. Compete &amp; Audit</text>
+      <text x="443" y="45" text-anchor="middle" fill="#374151" font-size="9.5">Stress-test in Qualifier #1;</text>
+      <text x="443" y="58" text-anchor="middle" fill="#374151" font-size="9.5">log breakages &amp; bounce-outs</text>
+
+      <polygon points="525,41 539,34 539,48" fill="#7b1fa2" transform="rotate(180 532 41)"/>
+
+      <rect x="545" y="10" width="167" height="62" rx="8" fill="#5b2c8e" stroke="#3b1763" stroke-width="2"/>
+      <text x="628" y="29" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="800">4. Isolate &amp; Upgrade</text>
+      <text x="628" y="45" text-anchor="middle" fill="#ffffff" font-size="9.5">Keep working assemblies;</text>
+      <text x="628" y="58" text-anchor="middle" fill="#ffffff" font-size="9.5">fix root causes in HW + SW</text>
+
+      <!-- Post-Competition Root-Cause Fix Bar -->
+      <rect x="8" y="88" width="704" height="60" rx="7" fill="#faf7fd" stroke="#c9b2e0" stroke-width="1.5"/>
+      <text x="20" y="105" fill="#5b2c8e" font-size="10" font-weight="800">KEY POST-COMPETITION #1 ENGINEERING UPGRADES:</text>
+      <text x="20" y="122" fill="#18181b" font-size="9.5">&bull; <tspan font-weight="700">Broken Intake Gears</tspan> &rarr; Added protective front plates + nametag &nbsp;&nbsp; &bull; <tspan font-weight="700">Defensive Bumps</tspan> &rarr; Added Pinpoint 4-Bar Pods + IMU hold()</text>
+      <text x="20" y="138" fill="#18181b" font-size="9.5">&bull; <tspan font-weight="700">Backspin Bounce-Outs</tspan> &rarr; Moved shooter to rear + cut hood for frontspin &nbsp;&nbsp; &bull; <tspan font-weight="700">Auto &amp; Tip Fouls</tspan> &rarr; Added HuskyLens AprilTag lock &amp; Auto</text>
+    </svg>
+    <div class="figure-caption">FIG 1: Team #8777&rsquo;s 4-stage engineering cycle and root-cause upgrades implemented after our first competition.</div>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 4</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 5: ROBOT ARCHITECTURE — THE POLLENATOR 300                        -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">5</div>
+  <div class="page-banner">
+    <h1>Robot Architecture: <em>The Pollenator 300</em></h1>
+    <span class="award-badge">Design &bull; Innovate</span>
+  </div>
+
+  <p>This year, our robot has taken a major step up. We noticed that last year&rsquo;s game was fairly similar to <em>BIOBUZZ</em>, but last year our intake was not as efficient as it could be and shooting balls took more time than we wanted. That lesson inspired us to design our this year's intake and shooting mechanism into a streamlined, <strong>front-to-back single-flow architecture</strong> so <em>The Pollenator 300</em> is faster, more precise, and more productive in scoring points. Guided by our returning members and lessons from our first competition, we refined every subsystem for reliability and quick pit serviceability.</p>
+
+  <!-- FIG 2: Single-Flow Robot Schematic + Hero Photo Placeholder -->
+  <div class="two-col-wide-left" style="margin-bottom:6px;">
+    <div class="figure-card" style="margin:0;">
+      <svg width="100%" height="186" viewBox="0 0 470 186" xmlns="http://www.w3.org/2000/svg">
+        <!-- Chassis outline -->
+        <rect x="28" y="34" width="414" height="122" rx="10" fill="#faf7fd" stroke="#3b1763" stroke-width="2.5"/>
+        <text x="235" y="22" text-anchor="middle" fill="#5b2c8e" font-size="10.5" font-weight="800">THE POLLENATOR 300 &mdash; SINGLE-FLOW BALL PATH (SIDE/TOP ARCHITECTURE)</text>
+
+        <!-- Mecanum wheels -->
+        <rect x="44" y="25" width="54" height="14" rx="4" fill="#334155"/><rect x="372" y="25" width="54" height="14" rx="4" fill="#334155"/>
+        <rect x="44" y="151" width="54" height="14" rx="4" fill="#334155"/><rect x="372" y="151" width="54" height="14" rx="4" fill="#334155"/>
+        <text x="235" y="177" text-anchor="middle" fill="#4b5563" font-size="8.8" font-weight="700">4-Wheel Mecanum Drive (51.37 in/s Fwd, 44.40 in/s Strafe) + 2&times; goBILDA 4-Bar Odometry Pods</text>
+
+        <!-- Front Armor + Intake -->
+        <rect x="18" y="54" width="12" height="82" rx="3" fill="#5b2c8e"/>
+        <text x="12" y="95" text-anchor="middle" fill="#5b2c8e" font-size="8.5" font-weight="800" transform="rotate(-90 12 95)">FRONT PLATES</text>
+        <rect x="36" y="48" width="102" height="94" rx="6" fill="#ede9fe" stroke="#7b1fa2" stroke-width="1.8"/>
+        <text x="87" y="65" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">1. INTAKE</text>
+        <circle cx="66" cy="92" r="11" fill="#a855f7" stroke="#3b1763" stroke-width="1.5"/>
+        <circle cx="87" cy="92" r="11" fill="#a855f7" stroke="#3b1763" stroke-width="1.5"/>
+        <circle cx="108" cy="92" r="11" fill="#a855f7" stroke="#3b1763" stroke-width="1.5"/>
+        <text x="87" y="116" text-anchor="middle" fill="#18181b" font-size="8.5">3 Rubber-Band Gears</text>
+        <text x="87" y="128" text-anchor="middle" fill="#4b5563" font-size="8">1 Motor (-0.9/+0.9)</text>
+        <text x="87" y="138" text-anchor="middle" fill="#4b5563" font-size="8">+ flower servo</text>
+
+        <!-- Arrow 1->2 -->
+        <line x1="140" y1="95" x2="164" y2="95" stroke="#d97706" stroke-width="3"/>
+        <polygon points="168,95 159,89 159,101" fill="#d97706"/>
+
+        <!-- Gravity Ramp -->
+        <rect x="170" y="48" width="120" height="94" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+        <text x="230" y="65" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="800">2. GRAVITY RAMP</text>
+        <circle cx="195" cy="92" r="10" fill="#facc15" stroke="#92400e" stroke-width="1.5"/>
+        <circle cx="219" cy="92" r="10" fill="#facc15" stroke="#92400e" stroke-width="1.5"/>
+        <circle cx="243" cy="92" r="10" fill="#facc15" stroke="#92400e" stroke-width="1.5"/>
+        <rect x="262" y="76" width="8" height="32" rx="2" fill="#b91c1c"/>
+        <text x="230" y="117" text-anchor="middle" fill="#18181b" font-size="8.5">Max 4 Pollen (G407)</text>
+        <text x="230" y="129" text-anchor="middle" fill="#4b5563" font-size="8">gate + kicker servos</text>
+        <text x="230" y="139" text-anchor="middle" fill="#b91c1c" font-size="7.8" font-weight="700">Gate-Before-Kick Lock</text>
+
+        <!-- Arrow 2->3 -->
+        <line x1="292" y1="95" x2="316" y2="95" stroke="#d97706" stroke-width="3"/>
+        <polygon points="320,95 311,89 311,101" fill="#d97706"/>
+
+        <!-- Rear Shooter + HuskyLens -->
+        <rect x="322" y="48" width="112" height="94" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+        <text x="378" y="65" text-anchor="middle" fill="#14532d" font-size="9.5" font-weight="800">3. REAR SHOOTER</text>
+        <circle cx="364" cy="93" r="14" fill="#15803d" stroke="#14532d" stroke-width="1.8"/>
+        <text x="364" y="96" text-anchor="middle" fill="#ffffff" font-size="7.8" font-weight="800">FF+P</text>
+        <rect x="390" y="79" width="34" height="24" rx="4" fill="#1e3a8a"/>
+        <text x="407" y="94" text-anchor="middle" fill="#ffffff" font-size="7.5" font-weight="700">CAM</text>
+        <text x="378" y="118" text-anchor="middle" fill="#18181b" font-size="8.5">Frontspin Cut Hood</text>
+        <text x="378" y="129" text-anchor="middle" fill="#4b5563" font-size="8">3300/3700 RPM + hood</text>
+        <text x="378" y="139" text-anchor="middle" fill="#1e3a8a" font-size="8" font-weight="700">HuskyLens AprilTags</text>
+
+        <!-- Exit Launch Arrow -->
+        <line x1="436" y1="88" x2="462" y2="66" stroke="#15803d" stroke-width="2.5" stroke-dasharray="4,2"/>
+        <polygon points="465,63 455,65 462,72" fill="#15803d"/>
+      </svg>
+      <div class="figure-caption">FIG 2: Single-flow front-intake to rear-shooter architecture minimizing chassis rotation.</div>
+    </div>
+
+    <div class="photo-card" style="height:100%;">
+      <img src="photos/pollenator300_hero.jpg" alt="The Pollenator 300 front-left 3/4 view showing front armor plate, POLLENATOR 300 nametag, 8777 sign, and shooter" style="object-position: center 50%;">
+      <div class="photo-card-caption"><em>The Pollenator 300</em>: Front armor plate &amp; nametag, 3D-printed corner guards, 8777 sign &amp; rear shooter.</div>
+    </div>
+  </div>
+
+  <h2 class="section-heading">Specifications &amp; Inspection Compliance (Rules R102, R105, R503, R701&ndash;R702)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:24%;">System / Rule Check</th>
+        <th style="width:15%;">Count / Limit</th>
+        <th style="width:61%;">Verified Configuration from Codebase &amp; Robot Build</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Drivetrain Motors</strong> (R503)</td>
+        <td><strong>4</strong> DC Motors</td>
+        <td>4-wheel <strong>Mecanum</strong> (<code>leftFront</code> [REV], <code>leftBack</code>, <code>rightFront</code>, <code>rightBack</code> [FWD]; <code>manualBrakeMode = true</code>). <code>[Insert motor model, gear ratio &amp; wheel dia.]</code></td>
+      </tr>
+      <tr>
+        <td><strong>Mechanism Motors</strong> (R503)</td>
+        <td><strong>2</strong> DC Motors<br><em>(6 / 8 total)</em></td>
+        <td><code>intake</code> (1 DC motor, <code>RUN_WITHOUT_ENCODER</code>) + <code>shooter</code> (1 <code>DcMotorEx</code>, <code>FLOAT</code> zero-power behavior, 28 CPR encoder, 1:1 ratio in code). <code>[Insert motor models]</code></td>
+      </tr>
+      <tr>
+        <td><strong>Servos</strong> (R503)</td>
+        <td><strong>4</strong> Servos<br><em>(4 / 8 total)</em></td>
+        <td><code>flower</code> (intake servo: <code>0.4</code>/<code>1.0</code>), <code>gate</code> (ramp gate: <code>0.7</code>/<code>0.0</code>), <code>kicker</code> (indexer: <code>1.0</code>/<code>0.0</code>), <code>hood</code> (shooter angle: <code>0.35</code>&ndash;<code>0.50</code>). <code>[Insert servo models]</code></td>
+      </tr>
+      <tr>
+        <td><strong>Control, Sensors &amp; LEDs</strong> (R701&ndash;R702)</td>
+        <td>100% Legal</td>
+        <td>REV Control Hub (<code>imu</code>: Logo UP, USB LEFT) + <code>[Confirm Expansion Hub]</code>, FTC SDK 12.0.0; <strong>goBILDA Pinpoint</strong> (<code>pinPoint</code>) + <strong>2&times; 4-Bar Pods</strong>; <strong>DFRobot HuskyLens</strong> I2C camera (R702 Ex. 5 legal); <strong>2&times; dual-color state LEDs</strong> (<code>red1/green1</code>, <code>red2/green2</code>).</td>
+      </tr>
+      <tr>
+        <td><strong>Sizing Limits</strong> (R102 / R105)</td>
+        <td>&le;18&quot;&sup3; Start;<br>&le;18&times;24&times;29&quot; Exp.</td>
+        <td>Starting footprint: <code>[Measure L &times; W &times; H]</code> &nbsp;|&nbsp; Max expanded envelope: <code>[Measure L &times; W &times; H]</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout-purple" style="margin-bottom:0;">
+    <div class="callout-title">Serviceability &amp; Pit Maintainability (Design Award)</div>
+    To use our shop and pit time wisely, we <strong>widened the mounting holes on our intake brackets</strong> because tight screws originally took too long to install, <strong>zip-tied all wiring</strong> cleanly out of moving paths, and engineered modular 3D-printed shooter and bumper parts for rapid between-match swaps.
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 5</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 6: SUBSYSTEM ENGINEERING — INTAKE & TRANSFER RAMP                 -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">6</div>
+  <div class="page-banner">
+    <h1>Subsystem Engineering: Intake &amp; Transfer Ramp</h1>
+    <span class="award-badge">Think &bull; Design &bull; Innovate</span>
+  </div>
+
+  <h2 class="section-heading" style="margin-top:6px;">Intake Subsystem &mdash; Iterative Engineering Evolution</h2>
+  <p style="margin-bottom:4px;">Our intake is a key subsystem for collecting 2.8-inch yellow <strong>Pollen</strong> off the field and moving it up to our shooting mechanism. Our intake uses <strong>3 rubber-band intake gears</strong> paired with a pressure-retaining entry ramp to pull balls cleanly up into the robot. Compared to last year, our intake collects Pollen far more efficiently, feeding more balls so we can score more Hive Tips. Through workshop testing and our first competition, we solved three major mechanical problems:</p>
+
+  <ol style="margin:2px 0 5px 0;">
+    <li style="margin-bottom:2px;"><strong>Iteration 1 &rarr; 2 (2 Gears &rarr; 3 Gears to Stop Jamming):</strong> With only two rubber-band gears, there was too much open space between them and Pollen would get stuck. Switching to <strong>three rubber-band gears</strong> eliminated the dead gap and created continuous grip up to the ramp.</li>
+    <li style="margin-bottom:2px;"><strong>Iteration 2 &rarr; 3 (1 Plate &rarr; 2 Metal Plates + Enlarged Holes):</strong> Our intake initially flexed while mounting on a single metal plate. Adding a <strong>second metal plate</strong> stabilized the assembly, and enlarging the mounting holes made assembly and pit repairs dramatically faster.</li>
+    <li style="margin-bottom:0;"><strong>Iteration 3 &rarr; 4 (Competition Armor Plates + Nametag):</strong> After our rubber-band intake gears broke during a high-contact match at our first competition, we mounted <strong>protective plates across the front of the intake</strong> to shield the gears from impact&mdash;and added our robot&rsquo;s custom nametag right onto the front plate.</li>
+  </ol>
+
+  <!-- FIG 3: 2-Gear vs 3-Gear Intake Diagram + Photo Slot -->
+  <div class="two-col-wide-left" style="margin-bottom:5px;">
+    <div class="figure-card" style="margin:0; padding:5px 7px 4px 7px;">
+      <svg width="100%" height="128" viewBox="0 0 470 136" xmlns="http://www.w3.org/2000/svg">
+        <!-- Left Panel: Iteration 1 (2 gears - jam) -->
+        <rect x="6" y="4" width="214" height="126" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+        <text x="113" y="21" text-anchor="middle" fill="#991b1b" font-size="10" font-weight="800">ITERATION 1: 2 GEARS (JAMMING)</text>
+        <circle cx="56" cy="70" r="20" fill="#cbd5e1" stroke="#475569" stroke-width="2" stroke-dasharray="5,3"/>
+        <circle cx="170" cy="70" r="20" fill="#cbd5e1" stroke="#475569" stroke-width="2" stroke-dasharray="5,3"/>
+        <!-- Stuck Pollen in wide gap -->
+        <circle cx="113" cy="74" r="17" fill="#facc15" stroke="#b91c1c" stroke-width="2.2"/>
+        <text x="113" y="77" text-anchor="middle" fill="#991b1b" font-size="8.5" font-weight="800">STUCK</text>
+        <line x1="78" y1="47" x2="148" y2="47" stroke="#b91c1c" stroke-width="1.5"/>
+        <text x="113" y="42" text-anchor="middle" fill="#991b1b" font-size="8.5" font-weight="700">Too much open gap</text>
+        <text x="113" y="116" text-anchor="middle" fill="#7f1d1d" font-size="8.8">1 mounting plate flexed; exposed front</text>
+
+        <!-- Arrow -->
+        <polygon points="226,68 242,60 242,76" fill="#7b1fa2" transform="rotate(180 234 68)"/>
+
+        <!-- Right Panel: Iteration 4 (3 gears + dual plates + armor) -->
+        <rect x="248" y="4" width="216" height="126" rx="7" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+        <text x="356" y="21" text-anchor="middle" fill="#14532d" font-size="10" font-weight="800">FINAL: 3 GEARS + ARMOR PLATES</text>
+        <!-- Protective front plates -->
+        <rect x="256" y="34" width="9" height="68" rx="2" fill="#5b2c8e"/>
+        <rect x="447" y="34" width="9" height="68" rx="2" fill="#5b2c8e"/>
+        <!-- 3 Tightly Spaced Gears -->
+        <circle cx="300" cy="70" r="19" fill="#a855f7" stroke="#3b1763" stroke-width="2" stroke-dasharray="5,3"/>
+        <circle cx="356" cy="70" r="19" fill="#a855f7" stroke="#3b1763" stroke-width="2" stroke-dasharray="5,3"/>
+        <circle cx="412" cy="70" r="19" fill="#a855f7" stroke="#3b1763" stroke-width="2" stroke-dasharray="5,3"/>
+        <!-- Smooth moving pollen -->
+        <circle cx="328" cy="46" r="12" fill="#facc15" stroke="#15803d" stroke-width="1.8"/>
+        <text x="356" y="108" text-anchor="middle" fill="#14532d" font-size="8.8" font-weight="700">Continuous grip &rarr; Zero jams</text>
+        <text x="356" y="121" text-anchor="middle" fill="#166534" font-size="8.5">2 metal plates + front armor &amp; nametag</text>
+      </svg>
+      <div class="figure-caption">FIG 3: Closing the intake gap with a 3rd rubber-band gear and shielding gears with front armor plates.</div>
+    </div>
+
+    <div class="photo-card" style="height:100%;">
+      <img src="photos/intake_ramp_closeup.jpg" alt="Close-up of intake drive belt, purple side plates, Pollen staged on gravity ramp, and REV indexer servo" style="object-position: center 48%;">
+      <div class="photo-card-caption">Intake belt &amp; side plates, Pollen staged on gravity ramp, REV indexer servo &amp; zip-tied wiring.</div>
+    </div>
+  </div>
+
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Transfer Ramp &amp; Software-Interlocked Indexing</h2>
+  <p style="margin-bottom:4px;">Our <strong>ramp</strong> ties together our intake and shooting mechanism. By angling the ramp so collected Pollen naturally rolls by gravity from the intake down into the shooter feed zone, we eliminated an extra transfer motor while ensuring smooth, consistent delivery. Two servos manage ball staging and release (<code>Ramp.java</code>):</p>
+  <ul style="margin:2px 0 5px 0;">
+    <li style="margin-bottom:2px;"><strong>Gate Servo (<code>gate</code>):</strong> Closes at position <code>0.7</code> during <code>Driving</code> and <code>Intake</code> states to hold balls securely on the ramp, and opens at position <code>0.0</code> when ready to shoot.</li>
+    <li style="margin-bottom:0;"><strong>Kicker Servo (<code>kicker</code>) with Safety Interlock:</strong> Advances one Pollen at a time (<code>0.0</code> kick, <code>1.0</code> retracted). In <code>OperatorController.java</code>, pressing <code>DPAD_LEFT</code> to kick is <strong>blocked in software unless <code>isGateOpen()</code> is <code>true</code></strong>, preventing mechanical jams or servo stalls against a closed gate, while retracting (<code>DPAD_RIGHT</code>) is always allowed.</li>
+  </ul>
+
+  <div class="callout-purple" style="margin:4px 0 0 0; padding:5px 9px; font-size:9.6pt; line-height:1.33;">
+    <div class="callout-title" style="margin-bottom:2px;">Intake Control Constants &amp; Rule G407 Compliance (Max 4 Scoring Elements)</div>
+    <ul style="margin:0; padding-left:16px;">
+      <li style="margin-bottom:2px;"><strong>Verified Motor &amp; Servo Control (<code>Intake.java</code>):</strong> Runs at <strong><code>-0.9</code> (90% inward power)</strong> in <code>Intake</code> state (<code>start()</code>), <code>0.0</code> stopped, and <strong><code>+0.9</code> (90% outward eject power)</strong> via <code>vomit()</code> on Operator <code>DPAD_DOWN</code>. An auxiliary <code>flower</code> servo moves between <code>0.4</code> (down, Driver <code>X</code>) and <code>1.0</code> (up, Driver <code>Y</code>) in <code>Intake</code> state (<code>[Team: confirm physical role of flower servo]</code>).</li>
+      <li style="margin-bottom:0;"><strong>Rule G407 Strategy:</strong> Because we do not use a ball-counting sensor, we enforce the 4-element limit through (1) physical ramp capacity (<code>[Confirm max 4 Pollen capacity]</code>), (2) automatic intake shutoff whenever exiting <code>Intake</code> state (<code>BioBuzzRobot.handleState()</code>), and (3) instant <code>+0.9</code> power reverse ejection (<code>vomit()</code>) to immediately clear an accidental 5th element (matching Rule G407&rsquo;s guidance on momentary reversal).</li>
+    </ul>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 6</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 7: SUBSYSTEM ENGINEERING — FRONTSPIN SHOOTING MECHANISM           -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">7</div>
+  <div class="page-banner">
+    <h1>Subsystem Engineering: Frontspin Shooter</h1>
+    <span class="award-badge">Think &bull; Innovate</span>
+  </div>
+
+  <h2 class="section-heading" style="margin:5px 0 3px 0;">Rear-Mounted Frontspin Conversion &amp; Adjustable Hood</h2>
+  <p style="margin-bottom:4px;">Our shooting mechanism is the key factor in our robot scoring points, launching 2.8-inch Pollen into the upward-facing <strong>Hive Cell</strong> (20&quot; wide &times; 14&quot; tall opening sitting <strong>53.5&quot;&ndash;65.6&quot; above the tiles</strong>, tilted at 30&deg; per Manual Section 9.6.2). At our first competition, our original shooter imparted <strong>backspin</strong>&mdash;causing Pollen to strike the inside back wall of the Hive Cell and bounce right back out.</p>
+  <p style="margin-bottom:5px;">After moving the shooter to the <strong>backside of our robot</strong>, we <strong>cut off a section of the shooter hood</strong> and changed the flywheel spin direction relative to the ball path. Now our flywheels roll Pollen up and out a short ramp with an <strong>adjustable hood</strong> using <strong>frontspin</strong>, driving balls downward into the Hive basket so they stay inside and trigger consistent Hive Tips.</p>
+
+  <!-- FIG 4: Frontspin vs Backspin Trajectory + FF+P Control Diagram -->
+  <div class="figure-card" style="margin:4px 0 6px 0; padding:5px 7px 4px 7px;">
+    <svg width="100%" height="148" viewBox="0 0 720 154" xmlns="http://www.w3.org/2000/svg">
+      <!-- Left: Trajectory & Frontspin Physics -->
+      <rect x="4" y="4" width="352" height="146" rx="7" fill="#faf7fd" stroke="#c9b2e0" stroke-width="1.5"/>
+      <text x="180" y="19" text-anchor="middle" fill="#3b1763" font-size="9.6" font-weight="800">FRONTSPIN vs. BACKSPIN INTO HIVE CELL (53.5&quot;&ndash;65.6&quot;)</text>
+
+      <!-- Robot Shooter -->
+      <rect x="16" y="96" width="72" height="36" rx="5" fill="#ede9fe" stroke="#5b2c8e" stroke-width="1.8"/>
+      <circle cx="48" cy="114" r="13" fill="#5b2c8e"/>
+      <path d="M40,108 A9,9 0 0,1 58,113" fill="none" stroke="#fef08a" stroke-width="2"/>
+      <polygon points="60,116 59,108 53,113" fill="#fef08a"/>
+      <path d="M64,96 Q83,93 85,112" fill="none" stroke="#d97706" stroke-width="3"/>
+      <text x="52" y="144" text-anchor="middle" fill="#3b1763" font-size="8.2" font-weight="700">Cut Hood (Servo)</text>
+
+      <!-- Hive Cell (angled 30 deg, lowered cleanly away from top label) -->
+      <g transform="translate(242,76) rotate(-28)">
+        <rect x="0" y="0" width="68" height="42" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.2"/>
+        <line x1="0" y1="2" x2="0" y2="40" stroke="#fee2e2" stroke-width="3.5"/>
+        <text x="36" y="29" text-anchor="middle" fill="#991b1b" font-size="8.5" font-weight="800">HIVE CELL</text>
+      </g>
+      <text x="294" y="138" text-anchor="middle" fill="#991b1b" font-size="8.2" font-weight="700">53.5&quot;&ndash;65.6&quot; High (30&deg;)</text>
+
+      <!-- Good Frontspin Arc (enters cell mouth cleanly without hitting text) -->
+      <path d="M70,100 Q152,26 248,76" fill="none" stroke="#15803d" stroke-width="2.4"/>
+      <circle cx="156" cy="54" r="8.5" fill="#facc15" stroke="#15803d" stroke-width="1.8"/>
+      <text x="148" y="39" text-anchor="middle" fill="#15803d" font-size="8.6" font-weight="800">Frontspin (stays in!)</text>
+      <!-- Downward kick inside hive -->
+      <path d="M248,76 L266,85" stroke="#15803d" stroke-width="2.2"/>
+      <polygon points="270,87 262,87 266,80" fill="#15803d"/>
+
+      <!-- Bad Backspin Bounce-out (cleanly above right of Hive with no collisions) -->
+      <path d="M276,62 Q302,38 336,48" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+      <polygon points="341,50 332,51 335,43" fill="#dc2626"/>
+      <text x="286" y="33" text-anchor="middle" fill="#b91c1c" font-size="8.2" font-weight="700">Old Backspin Bounce-Out</text>
+
+      <!-- Right: Custom FF + P Velocity Control Loop -->
+      <rect x="364" y="4" width="352" height="146" rx="7" fill="#faf7fd" stroke="#c9b2e0" stroke-width="1.5"/>
+      <text x="540" y="19" text-anchor="middle" fill="#3b1763" font-size="9.6" font-weight="800">CUSTOM FLYWHEEL VELOCITY CONTROL LOOP (Shooter.java)</text>
+
+      <!-- Target RPM -->
+      <rect x="374" y="38" width="76" height="36" rx="5" fill="#ede9fe" stroke="#5b2c8e" stroke-width="1.6"/>
+      <text x="412" y="53" text-anchor="middle" fill="#3b1763" font-size="8.6" font-weight="800">Target RPM</text>
+      <text x="412" y="66" text-anchor="middle" fill="#5b2c8e" font-size="8.4">3300 / 3700</text>
+
+      <!-- Feedforward Box -->
+      <rect x="468" y="30" width="114" height="31" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+      <text x="525" y="43" text-anchor="middle" fill="#92400e" font-size="8.4" font-weight="800">Feedforward (FF)</text>
+      <text x="525" y="55" text-anchor="middle" fill="#18181b" font-size="8.1">0.000171&middot;RPM + 0.080</text>
+
+      <!-- Feedback Box -->
+      <rect x="468" y="69" width="114" height="31" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+      <text x="525" y="82" text-anchor="middle" fill="#14532d" font-size="8.4" font-weight="800">Proportional (P)</text>
+      <text x="525" y="94" text-anchor="middle" fill="#18181b" font-size="8.1">0.00045 &middot; (Target &minus; Actual)</text>
+
+      <!-- Motor Box -->
+      <rect x="606" y="44" width="100" height="45" rx="5" fill="#5b2c8e"/>
+      <text x="656" y="62" text-anchor="middle" fill="#fef08a" font-size="8.6" font-weight="800">DcMotorEx</text>
+      <text x="656" y="74" text-anchor="middle" fill="#ffffff" font-size="8">Power clamp [0, 1]</text>
+      <text x="656" y="84" text-anchor="middle" fill="#e9d5ff" font-size="7.8">FLOAT coast mode</text>
+
+      <!-- Encoder Feedback Line -->
+      <rect x="478" y="114" width="176" height="28" rx="5" fill="#ffffff" stroke="#5b2c8e" stroke-width="1.4"/>
+      <text x="566" y="126" text-anchor="middle" fill="#3b1763" font-size="8.3" font-weight="700">Encoder Feedback (28 CPR, 1:1)</text>
+      <text x="566" y="137" text-anchor="middle" fill="#4b5563" font-size="7.9">RPM = (getVelocity() / 28) &times; 60</text>
+
+      <!-- Wiring Arrows -->
+      <line x1="450" y1="50" x2="466" y2="46" stroke="#3b1763" stroke-width="1.6"/>
+      <line x1="450" y1="60" x2="466" y2="81" stroke="#3b1763" stroke-width="1.6"/>
+      <line x1="582" y1="46" x2="604" y2="60" stroke="#3b1763" stroke-width="1.6"/>
+      <line x1="582" y1="85" x2="604" y2="73" stroke="#3b1763" stroke-width="1.6"/>
+      <path d="M656,89 L656,128 L654,128" fill="none" stroke="#5b2c8e" stroke-width="1.5"/>
+      <path d="M478,128 L412,128 L412,87 L466,87" fill="none" stroke="#15803d" stroke-width="1.5"/>
+      <polygon points="468,87 460,83 460,91" fill="#15803d"/>
+    </svg>
+    <div class="figure-caption">FIG 4: Left &mdash; Frontspin hood geometry vs. prior backspin bounce-outs. Right &mdash; Custom software FF+P flywheel velocity loop.</div>
+  </div>
+
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Flywheel Velocity Math &amp; Empirical Gain Tuning (Think Award 1.D)</h2>
+  <p style="margin-bottom:4px;">Open-loop shooter power drops as battery voltage sags or right after a Pollen exits the wheel. Instead, we run a custom closed-loop <strong>Feedforward + Proportional</strong> controller in <code>Shooter.java</code> using <code>DcMotorEx.getVelocity()</code> and <code>ZeroPowerBehavior.FLOAT</code>. We built three dedicated tuner OpModes (<code>Shooter_kSTuner</code>, <code>Shooter_kVTuner</code>, <code>Shooter_kPTuner</code>) with adjustable step sizes from <code>0.01</code> down to <code>0.000001</code> to tune each gain systematically:</p>
+
+  <div class="math-box" style="padding:5px 8px; margin:4px 0 5px 0;">
+    <div class="formula" style="font-size:10.2pt; margin:2px 0;">RPM<sub>actual</sub> = ((ticks/sec &divide; 28) &times; 60) &divide; 1 &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp; Power = clamp<sub>[0, 1]</sub>(k<sub>V</sub> &middot; RPM<sub>target</sub> + k<sub>S</sub> + k<sub>P</sub> &middot; (RPM<sub>target</sub> &minus; RPM<sub>actual</sub>))</div>
+    <div style="text-align:center; font-size:9pt; color:#4b5563;">
+      <strong>TeleOp Headroom Check (3700 RPM):</strong> Steady-state FF = <code>0.080 + (0.000171 &times; 3700) = 0.713</code> &rarr; leaves <strong>28.7% power headroom</strong> for instant proportional recovery between shots. &nbsp;|&nbsp; <strong>Auto (3300 RPM):</strong> FF = <code>0.644</code>.
+    </div>
+  </div>
+
+  <table class="compact-table" style="margin:4px 0 5px 0;">
+    <thead>
+      <tr>
+        <th style="width:23%;">Shooter Parameter</th>
+        <th style="width:24%;">Verified Value (Code)</th>
+        <th style="width:53%;">Engineering Role &amp; Calibration Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Feedforward Gains</strong></td><td><code>kS = 0.080</code>; <code>kV = 0.000171</code></td><td>Overcomes static friction (<code>kS</code>) &amp; predicts baseline power per RPM (<code>kV</code>).</td></tr>
+      <tr><td><strong>Proportional Gain</strong></td><td><code>kP = 0.00045</code> power/RPM</td><td>Rapidly restores flywheel speed after each ball drops wheel RPM.</td></tr>
+      <tr><td><strong>Target Speeds &amp; Timing</strong></td><td>TeleOp <code>3700 RPM</code>; Auto <code>3300 RPM</code></td><td><code>SPINUP_MS = 500 ms</code>; <code>KICKER_WAIT_MS = 500 ms</code> (1.0 s/ball while holding RPM).</td></tr>
+      <tr><td><strong>Adjustable Hood Presets</strong></td><td><code>0.35</code>, <code>0.40</code>, <code>0.45</code>, <code>0.50</code></td><td>Operator <code>A/B/X/Y</code> selects preset in <code>Shooting</code> state; Auto uses <code>POSITION_1 (0.35)</code>.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="todo-box" style="margin:4px 0 0 0; padding:5px 8px; font-size:9.4pt; line-height:1.3;">
+    <span class="todo-label" style="margin-bottom:2px;">TEAM TO MEASURE ON ROBOT</span><br>
+    Flywheel wheel diameter: <code>[in]</code> &nbsp;|&nbsp; Verify actual mechanical gear ratio: <code>[1:1?]</code> &nbsp;|&nbsp; Physical hood launch angles (&deg;) for presets 0.35 / 0.40 / 0.45 / 0.50: <code>[&deg; / &deg; / &deg; / &deg;]</code> &nbsp;|&nbsp; Shot accuracy before vs. after hood cut: <code>[__% &rarr; __%]</code>.
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 7</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 8: CUSTOM FABRICATION & 3D PRINTING                               -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">8</div>
+  <div class="page-banner">
+    <h1>Custom Fabrication &amp; 3D Printing</h1>
+    <span class="award-badge">Design &bull; Connect</span>
+  </div>
+
+  <h2 class="section-heading">Growing Student CAD &amp; Additive Manufacturing Skills</h2>
+  <p>Our <strong>3D Printing sub-team</strong> has come a long way since the beginning of the season. Although our 3D printing team did not originally have much experience with 3D printing, they pushed through and learned quickly from one of our <strong>student mentors who is an alumnus of our team</strong>. 3D printing has become a newer aspect of our team, and we spent a full season having our student mentor teach members how to design and print parts. The expectation is that this 3D printing knowledge will be passed down to our new members every season&mdash;making additive manufacturing a permanent capability for Team #8777.</p>
+  <p>Our 3D printing team started by learning how to model shapes and engrave initials or custom graphics into parts, making it a fun, accessible way to practice CAD. As their skills matured, they moved on to designing and printing mission-critical parts across <em>The Pollenator 300</em>, including <strong>most aspects of our shooting mechanism, protective bumpers for our robot, and components of our intake</strong>.</p>
+
+  <h2 class="section-heading">Custom 3D-Printed Parts on <em>The Pollenator 300</em></h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:24%;">Printed Assembly</th>
+        <th style="width:42%;">Function &amp; Engineering Benefit</th>
+        <th style="width:34%;">Material / Infill / Print Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Shooting Mechanism Housings &amp; Hood Guides</strong></td>
+        <td>Forms the core structural geometry of our rear shooter and adjustable hood, enabling fast post-competition iteration when converting from backspin to frontspin.</td>
+        <td><code>[Team: insert filament e.g., PLA+/PETG, infill %, wall loops]</code></td>
+      </tr>
+      <tr>
+        <td><strong>Protective Chassis Bumpers</strong></td>
+        <td>Shields our Mecanum frame and electronics during high-contact <em>BIOBUZZ</em> matches while providing clean, snag-free perimeter protection.</td>
+        <td><code>[Team: insert filament, infill %, mounting details]</code></td>
+      </tr>
+      <tr>
+        <td><strong>Intake Alignment Parts &amp; Custom Engravings</strong></td>
+        <td>Custom spacers and mounts keep our 3-gear intake aligned; engraved plates and tags add team identity and modular pit replacements.</td>
+        <td><code>[Team: insert filament, infill %, CAD tool]</code></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-heading">CAD &amp; Printed Component Showcase</h2>
+  <div class="three-col" style="margin:6px 0 8px 0;">
+    <div class="photo-card" style="height:2.18in;">
+      <img src="photos/printed_shooter_hood.jpg" alt="Side view of purple 3D-printed frontspin cut shooter hood, lime-green flywheel, and 8777 frame" style="object-position: center 48%;">
+      <div class="photo-card-caption">3D-printed frontspin cut shooter hood, flywheel housing &amp; <code>8777</code> frame.</div>
+    </div>
+    <div class="photo-card" style="height:2.18in;">
+      <img src="photos/printed_bumpers_led_match.jpg" alt="The Pollenator 300 in live match play showing purple 3D-printed panels, 8777 plate, and glowing translucent LED housing" style="object-position: 62% 58%;">
+      <div class="photo-card-caption">3D-printed purple armor panels, bumpers &amp; glowing LED diffuser in match play.</div>
+    </div>
+    <div class="photo-card" style="height:2.18in;">
+      <img src="photos/shop_3dprinter_fab.jpg" alt="Students fabricating polycarbonate on bandsaw beside Creality 3D printer and Creality CFS multi-filament unit" style="object-position: 100% 58%;">
+      <div class="photo-card-caption">Shop fabrication beside our Creality 3D printer &amp; CFS multi-filament system.</div>
+    </div>
+  </div>
+
+  <div class="todo-box" style="margin-bottom:0;">
+    <span class="todo-label">TEAM TO COMPLETE &mdash; CAD &amp; PRINTER SPECS</span>
+    <strong>CAD Software Used:</strong> <code>[e.g., Onshape / Tinkercad / Fusion]</code> &nbsp;|&nbsp;
+    <strong>3D Printer Model(s):</strong> Creality 3D Printer + Creality CFS <code>[confirm exact model]</code> &nbsp;|&nbsp;
+    <strong>Design Iteration Count:</strong> <code>[e.g., X hood revisions printed]</code>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 8</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 9: CONTROL SYSTEMS — ODOMETRY, IMU & TELEOP ARCHITECTURE          -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">9</div>
+  <div class="page-banner">
+    <h1>Control Systems: Odometry, IMU &amp; TeleOp</h1>
+    <span class="award-badge">Control Award &bull; Section 6.3.7</span>
+  </div>
+
+  <!-- FIG 5: Full Control Architecture Diagram -->
+  <div class="figure-card" style="margin-top:0;">
+    <svg width="100%" height="148" viewBox="0 0 720 148" xmlns="http://www.w3.org/2000/svg">
+      <!-- Sensors Column -->
+      <rect x="8" y="8" width="194" height="38" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+      <text x="105" y="24" text-anchor="middle" fill="#1e3a8a" font-size="9.5" font-weight="800">DFRobot HuskyLens (I2C)</text>
+      <text x="105" y="38" text-anchor="middle" fill="#1e40af" font-size="8.3">320&times;240 &bull; TAG_RECOGNITION &bull; 50ms</text>
+
+      <rect x="8" y="55" width="194" height="38" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+      <text x="105" y="71" text-anchor="middle" fill="#14532d" font-size="9.5" font-weight="800">goBILDA Pinpoint + 2&times; 4-Bar Pods</text>
+      <text x="105" y="85" text-anchor="middle" fill="#166534" font-size="8.3">X: -0.8124&quot; (FWD) | Y: -1.4009&quot; (REV)</text>
+
+      <rect x="8" y="102" width="194" height="38" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+      <text x="105" y="118" text-anchor="middle" fill="#92400e" font-size="9.5" font-weight="800">REV IMU + Flywheel Encoder</text>
+      <text x="105" y="132" text-anchor="middle" fill="#78350f" font-size="8.3">Logo UP / USB LEFT &bull; 28 CPR Vel.</text>
+
+      <!-- Arrows Left -> Center -->
+      <line x1="202" y1="27" x2="246" y2="55" stroke="#1d4ed8" stroke-width="1.8"/>
+      <line x1="202" y1="74" x2="246" y2="74" stroke="#15803d" stroke-width="1.8"/>
+      <line x1="202" y1="121" x2="246" y2="93" stroke="#d97706" stroke-width="1.8"/>
+
+      <!-- Center: REV Control Hub -->
+      <rect x="248" y="16" width="224" height="116" rx="9" fill="#5b2c8e" stroke="#3b1763" stroke-width="2.2"/>
+      <text x="360" y="36" text-anchor="middle" fill="#fef08a" font-size="10.5" font-weight="800">REV CONTROL HUB (SDK 12.0.0)</text>
+      <text x="360" y="53" text-anchor="middle" fill="#ffffff" font-size="8.8">&bull; Pedro Pathing 3.0.1 (Foresight Hold)</text>
+      <text x="360" y="68" text-anchor="middle" fill="#ffffff" font-size="8.8">&bull; SolversLib 0.3.6 (GamepadEx / Timers)</text>
+      <text x="360" y="83" text-anchor="middle" fill="#ffffff" font-size="8.8">&bull; 3-State Machine (Drive / Intake / Shoot)</text>
+      <text x="360" y="98" text-anchor="middle" fill="#ffffff" font-size="8.8">&bull; Vision Lockout + Gate-Before-Kick</text>
+      <text x="360" y="113" text-anchor="middle" fill="#e9d5ff" font-size="8.8">&bull; Custom FF+P Shooter Velocity Loop</text>
+
+      <!-- Arrows Center -> Right -->
+      <line x1="472" y1="55" x2="516" y2="27" stroke="#5b2c8e" stroke-width="1.8"/>
+      <line x1="472" y1="74" x2="516" y2="74" stroke="#5b2c8e" stroke-width="1.8"/>
+      <line x1="472" y1="93" x2="516" y2="121" stroke="#5b2c8e" stroke-width="1.8"/>
+
+      <!-- Actuators Column -->
+      <rect x="518" y="8" width="194" height="38" rx="6" fill="#f4eef9" stroke="#7b1fa2" stroke-width="1.6"/>
+      <text x="615" y="24" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">4&times; Mecanum Drive Motors</text>
+      <text x="615" y="38" text-anchor="middle" fill="#4b5563" font-size="8.3">Manual Drive + Bump-Recovery Hold</text>
+
+      <rect x="518" y="55" width="194" height="38" rx="6" fill="#f4eef9" stroke="#7b1fa2" stroke-width="1.6"/>
+      <text x="615" y="71" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">Intake, Shooter &amp; 4 Servos</text>
+      <text x="615" y="85" text-anchor="middle" fill="#4b5563" font-size="8.3">intake, shooter | flower, gate, kicker, hood</text>
+
+      <rect x="518" y="102" width="194" height="38" rx="6" fill="#f4eef9" stroke="#7b1fa2" stroke-width="1.6"/>
+      <text x="615" y="118" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">2&times; Dual-Color State LEDs</text>
+      <text x="615" y="132" text-anchor="middle" fill="#4b5563" font-size="8.3">Amber=Drive | Red=Intake | Green=Shoot</text>
+    </svg>
+    <div class="figure-caption">FIG 5: Closed-loop sensor-to-actuator control architecture on <em>The Pollenator 300</em>.</div>
+  </div>
+
+  <h2 class="section-heading">Control Systems Summary (Control Award Criteria 1.A&ndash;1.C)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:26%;">Control Component</th>
+        <th style="width:27%;"><em>BIOBUZZ</em> Challenge Solved</th>
+        <th style="width:47%;">Function &amp; Closed-Loop Behavior</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>goBILDA Pinpoint + 4-Bar Pods + Pedro Pathing Foresight</strong></td>
+        <td>Defensive bumping and forceful robot contact during matches knocks the robot off its aiming spot.</td>
+        <td>Continuously tracks <code>(X, Y, &theta;)</code> pose via two dead-wheel pods + onboard IMU. Holding <strong>Driver Gamepad 1 <code>A</code></strong> latches the pose once (<code>follower.hold(follower.pose())</code>) so Foresight automatically drives the robot back to its exact firing spot if bumped.</td>
+      </tr>
+      <tr>
+        <td><strong>3-State Machine &amp; Dual-Color LEDs</strong> (<code>BioBuzzRobot.java</code>)</td>
+        <td>Prevents conflicting mechanisms from running simultaneously and gives drivers instant visual confirmation.</td>
+        <td>Operator <code>LB+B</code> (<code>Driving</code> / <span class="led-dot" style="background:#f59e0b;"></span>Amber), <code>LB+X</code> (<code>Intake</code> / <span class="led-dot" style="background:#dc2626;"></span>Red), and <code>LB+A</code> (<code>Shooting</code> / <span class="led-dot" style="background:#16a34a;"></span>Green) automatically stop conflicting motors, close the gate, retract the kicker, and update both LEDs.</td>
+      </tr>
+      <tr>
+        <td><strong>TeleOp Vision Shoot-Lockout &amp; Manual Override</strong> (<code>OperatorController.java</code>)</td>
+        <td>Prevents blind shots when misaligned, avoiding wasted cycles and Rule G417 fouls on a downward Cell.</td>
+        <td>Entering <code>Shooting</code> (<code>LB+A</code>) is <strong>blocked unless HuskyLens sees an alliance Hive tag</strong> (debounced across 2 misses at 50 ms polling). Holding <strong><code>LB + RB + A</code></strong> invokes <strong>Manual Override</strong> (<code>Shooting (OVERRIDE)</code> telemetry) if the camera is obstructed or fails.</td>
+      </tr>
+      <tr>
+        <td><strong>Gate-Before-Kicker &amp; Flywheel FF+P</strong></td>
+        <td>Prevents servo jamming against a closed ramp gate and maintains shot consistency under battery sag.</td>
+        <td><code>kicker</code> (<code>DPAD_LEFT</code>) only fires when <code>isGateOpen() == true</code>; flywheel continuously holds <code>3700 RPM</code> (TeleOp) / <code>3300 RPM</code> (Auto) via closed-loop FF+P.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="section-heading">Empirically Tuned Odometry &amp; Foresight Parameters (<code>pedro/Constants.java</code>)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:28%;">Parameter Group</th>
+        <th style="width:72%;">Verified Tuned Values from System Identification &amp; <code>Pinpoint_Diagnostic</code></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Pinpoint Pod Offsets</strong></td><td><code>xPodOffset = -0.8124 in</code> (<code>FORWARD</code>) &nbsp;|&nbsp; <code>yPodOffset = -1.4009 in</code> (<code>REVERSED</code>) &nbsp;|&nbsp; <code>goBILDA_4_BAR_POD</code></td></tr>
+      <tr><td><strong>Chassis Kinematics</strong></td><td>Max Velocity: <strong>51.37 in/s</strong> Forward, <strong>44.40 in/s</strong> Strafe &nbsp;|&nbsp; Natural Decel: <strong>42.74 in/s&sup2;</strong> Fwd, <strong>77.01 in/s&sup2;</strong> Strafe</td></tr>
+      <tr><td><strong>Piecewise Pose-Hold Gains</strong></td><td>Switches at <strong>2.5 in</strong> error &mdash; Forward: <code>0.1794</code> (primary) / <code>0.0663</code> (secondary); Strafe: <code>0.2546</code> / <code>0.0941</code>; Heading P: <code>1.8132</code>; Coast/Brake FF: <code>0.0201</code> / <code>0.0171</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 9</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 10: CONTROL SYSTEMS — APRILTAG VISION & 30-SECOND AUTONOMOUS      -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">10</div>
+  <div class="page-banner">
+    <h1>Vision &amp; 30-Second Autonomous Strategy</h1>
+    <span class="award-badge">Control Award &bull; Think Award</span>
+  </div>
+
+  <h2 class="section-heading">DFRobot HuskyLens AprilTag Vision</h2>
+  <p>Another major upgrade we added after our first competition was mounting a <strong>DFRobot HuskyLens camera</strong> (I2C, <code>320 &times; 240</code>, <code>TAG_RECOGNITION</code> mode&mdash;explicitly legal under Manual Rule R702 Example 5) directly onto our shooting mechanism for both Autonomous and TeleOp. In Autonomous, the camera detects when a Hive tips via its bottom AprilTag clusters, automatically shooting 3&ndash;4 pre-loaded Pollen into the upward-facing Cell and immediately parking in the Loading Zone while leaving room for our alliance partner. In TeleOp, it prevents shooting unless our alliance&rsquo;s Hive AprilTags are detected (with our <code>LB + RB + A</code> override if the camera ever malfunctions), helping prevent Rule G417 penalties for hitting the wrong end of the Hive.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:26%;">Alliance &amp; Field Side</th>
+        <th style="width:24%;">Official <em>BIOBUZZ</em> 36h11 IDs</th>
+        <th style="width:22%;">HuskyLens Learned IDs</th>
+        <th style="width:28%;">Filtering &amp; Diagnostics</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Red Backside (Scoring)</strong></td><td>IDs <code>30, 31, 32, 33</code></td><td><code>{ 1, 2, 3, 4 }</code></td><td rowspan="4" style="vertical-align:middle; background:#faf7fd;">Polled every <strong>50 ms</strong>.<br><strong>Auto:</strong> requires <strong>2 consecutive frames</strong> to trigger.<br><strong>TeleOp:</strong> requires <strong>2 consecutive misses</strong> to drop lock.<br>Live <code>opModeInInit()</code> check verifies connection &amp; visible IDs before Play.</td></tr>
+      <tr><td><strong>Red Garden (Audience)</strong></td><td>IDs <code>34, 35, 36, 37</code></td><td><code>{ 5, 6, 7, 8 }</code></td></tr>
+      <tr><td><strong>Blue Garden (Audience)</strong></td><td>IDs <code>38, 39, 40, 41</code></td><td><code>{ 9, 10, 11, 12 }</code></td></tr>
+      <tr><td><strong>Blue Backside (Scoring)</strong></td><td>IDs <code>42, 43, 44, 45</code></td><td><code>{ 13, 14, 15, 16 }</code></td></tr>
+    </tbody>
+  </table>
+
+  <!-- FIG 6: 30-Second Autonomous Flowcharts -->
+  <div class="figure-card">
+    <svg width="100%" height="184" viewBox="0 0 720 184" xmlns="http://www.w3.org/2000/svg">
+      <!-- Top Track: Backside Shoot & Park -->
+      <rect x="6" y="6" width="708" height="76" rx="7" fill="#faf7fd" stroke="#7b1fa2" stroke-width="1.6"/>
+      <text x="16" y="22" fill="#5b2c8e" font-size="9.8" font-weight="800">AUTO A: BACKSIDE SHOOT &amp; PARK (Red / Blue &bull; Auto-Preselects Matching TeleOp)</text>
+
+      <rect x="16" y="30" width="118" height="42" rx="5" fill="#ede9fe" stroke="#5b2c8e" stroke-width="1.3"/>
+      <text x="75" y="47" text-anchor="middle" fill="#3b1763" font-size="8.6" font-weight="800">1. Leave Wall</text>
+      <text x="75" y="61" text-anchor="middle" fill="#374151" font-size="8">Back 500ms (0.5 pwr)</text>
+
+      <line x1="134" y1="51" x2="152" y2="51" stroke="#5b2c8e" stroke-width="1.8"/>
+      <polygon points="156,51 149,47 149,55" fill="#5b2c8e"/>
+
+      <rect x="158" y="30" width="174" height="42" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+      <text x="245" y="47" text-anchor="middle" fill="#1e3a8a" font-size="8.6" font-weight="800">2. Wait for Hive Tip (Tag Lock)</text>
+      <text x="245" y="61" text-anchor="middle" fill="#1e40af" font-size="8">Poll 50ms up to 20s (2 frames)</text>
+
+      <line x1="332" y1="51" x2="350" y2="51" stroke="#5b2c8e" stroke-width="1.8"/>
+      <polygon points="354,51 347,47 347,55" fill="#5b2c8e"/>
+
+      <rect x="356" y="30" width="184" height="42" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.3"/>
+      <text x="448" y="47" text-anchor="middle" fill="#14532d" font-size="8.6" font-weight="800">3. Fire 4 Pre-Loads (3300 RPM)</text>
+      <text x="448" y="61" text-anchor="middle" fill="#166534" font-size="8">0.5s spinup + 4&times;(0.5s kick/unkick)</text>
+
+      <line x1="540" y1="51" x2="558" y2="51" stroke="#5b2c8e" stroke-width="1.8"/>
+      <polygon points="562,51 555,47 555,55" fill="#5b2c8e"/>
+
+      <rect x="564" y="30" width="140" height="42" rx="5" fill="#5b2c8e"/>
+      <text x="634" y="47" text-anchor="middle" fill="#fef08a" font-size="8.6" font-weight="800">4. Loading Zone Park</text>
+      <text x="634" y="61" text-anchor="middle" fill="#ffffff" font-size="8">Strafe Left 2.5s (5 pts)</text>
+
+      <!-- Bottom Track: Garden 3+1 Tip-Aware Auto -->
+      <rect x="6" y="92" width="708" height="86" rx="7" fill="#faf7fd" stroke="#15803d" stroke-width="1.6"/>
+      <text x="16" y="108" fill="#14532d" font-size="9.8" font-weight="800">AUTO B: GARDEN SIDE 3+1 TIP-AWARE SHOOT &amp; PARK (Solves Flywheel Vibration Blur)</text>
+
+      <rect x="16" y="116" width="112" height="52" rx="5" fill="#ede9fe" stroke="#5b2c8e" stroke-width="1.3"/>
+      <text x="72" y="133" text-anchor="middle" fill="#3b1763" font-size="8.5" font-weight="800">1. Clean Scan</text>
+      <text x="72" y="146" text-anchor="middle" fill="#374151" font-size="7.8">Shooter OFF; back</text>
+      <text x="72" y="158" text-anchor="middle" fill="#374151" font-size="7.8">0.5s &rarr; 0.5s tag check</text>
+
+      <line x1="128" y1="142" x2="142" y2="142" stroke="#15803d" stroke-width="1.8"/>
+      <polygon points="146,142 139,138 139,146" fill="#15803d"/>
+
+      <rect x="148" y="116" width="122" height="52" rx="5" fill="#f0fdf4" stroke="#15803d" stroke-width="1.3"/>
+      <text x="209" y="133" text-anchor="middle" fill="#14532d" font-size="8.5" font-weight="800">2. Volley #1 (3 Balls)</text>
+      <text x="209" y="146" text-anchor="middle" fill="#166534" font-size="7.8">3300 RPM &bull; Hood 0.35</text>
+      <text x="209" y="158" text-anchor="middle" fill="#166534" font-size="7.8">Then stop flywheel</text>
+
+      <line x1="270" y1="142" x2="284" y2="142" stroke="#15803d" stroke-width="1.8"/>
+      <polygon points="288,142 281,138 281,146" fill="#15803d"/>
+
+      <rect x="290" y="116" width="118" height="52" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.3"/>
+      <text x="349" y="133" text-anchor="middle" fill="#92400e" font-size="8.5" font-weight="800">3. Vibration Settle</text>
+      <text x="349" y="146" text-anchor="middle" fill="#78350f" font-size="7.8">Wait 5.0s for wheel</text>
+      <text x="349" y="158" text-anchor="middle" fill="#78350f" font-size="7.8">stop &amp; Hive tip</text>
+
+      <line x1="408" y1="142" x2="422" y2="142" stroke="#15803d" stroke-width="1.8"/>
+      <polygon points="426,142 419,138 419,146" fill="#15803d"/>
+
+      <rect x="428" y="116" width="144" height="52" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+      <text x="500" y="131" text-anchor="middle" fill="#1e3a8a" font-size="8.5" font-weight="800">4. Re-Check Tag (0.5s)</text>
+      <text x="500" y="144" text-anchor="middle" fill="#15803d" font-size="7.8" font-weight="700">Seen &rarr; Fire 4th Ball</text>
+      <text x="500" y="157" text-anchor="middle" fill="#b91c1c" font-size="7.8" font-weight="700">Gone (Tipped!) &rarr; Skip</text>
+
+      <line x1="572" y1="142" x2="586" y2="142" stroke="#15803d" stroke-width="1.8"/>
+      <polygon points="590,142 583,138 583,146" fill="#15803d"/>
+
+      <rect x="592" y="116" width="112" height="52" rx="5" fill="#5b2c8e"/>
+      <text x="648" y="133" text-anchor="middle" fill="#fef08a" font-size="8.5" font-weight="800">5. Multi-Leg Park</text>
+      <text x="648" y="146" text-anchor="middle" fill="#ffffff" font-size="7.8">Strafe R 2s &rarr; Back</text>
+      <text x="648" y="158" text-anchor="middle" fill="#ffffff" font-size="7.8">2.5s &rarr; Strafe R 1.5s</text>
+    </svg>
+    <div class="figure-caption">FIG 6: Alliance-flexible 30-second Autonomous routines (plus 2 Park-Only fallbacks: <code>Alliance Park</code> &amp; <code>Garden Park</code>).</div>
+  </div>
+
+  <div class="callout-purple" style="margin-bottom:6px;">
+    <div class="callout-title">Control Engineering Lesson Learned &mdash; Solving Vibration-Induced Camera Blur</div>
+    During testing of our Garden-Side Autonomous, we discovered that running the flywheel while scanning vibrated the HuskyLens enough to blur AprilTag readings. We fixed this by keeping the shooter <strong>off</strong> during the initial backup scan and adding a <strong>5.0-second settle wait</strong> (<code>SHOOTER_SETTLE_WAIT_MS = 5000</code>) after the 3-ball volley so both chassis vibration and the Hive pivot settle cleanly before deciding whether to launch the 4th ball. All Shoot &amp; Park Autos also use <code>preselectTeleOp</code> to queue the matching alliance TeleOp automatically (per Rule G305 best practice).
+  </div>
+
+  <div class="todo-box" style="margin-bottom:0;">
+    <span class="todo-label">TEAM TO COMPLETE &mdash; RELIABILITY DATA</span>
+    <strong>Auto Pre-Load Accuracy:</strong> <code>[X/4 Pollen avg]</code> &nbsp;|&nbsp; <strong>Auto Park Rate:</strong> <code>[__%]</code> &nbsp;|&nbsp; <strong>TeleOp Bump-Recovery Consistency:</strong> <code>[__%]</code> &nbsp;|&nbsp; <em>Note: confirm HuskyLens trained IDs 1&ndash;16 physically match official tags 30&ndash;45.</em>
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 10</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- PAGE 11: COMPETITION SCOUTING & ALLIANCE STRATEGY                      -->
+<!-- ===================================================================== -->
+<div class="page content-page">
+  <div class="page-top-num">11</div>
+  <div class="page-banner">
+    <h1>Competition Scouting &amp; Alliance Strategy</h1>
+    <span class="award-badge">Sustain &bull; Design</span>
+  </div>
+
+  <h2 class="section-heading">Data-Driven Alliance Selection</h2>
+  <p>Our <strong>scouting</strong> is an important part of our team during competitions. The scouting forms we use are separated into <strong>four categories: Before, Auto/Autonomous, TeleOperation, and End</strong>. With this form, we can objectively see which teams we can best work with rather than guessing from rankings alone. Scouting heavily impacts our tournament success because if we reach the <strong>top 6</strong>, we will need to align with a complementary partner, and if we advance to the <strong>semifinals</strong>, choosing a reliable teammate whose robot fits our strategy makes all the difference.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%;">Scouting Phase</th>
+        <th style="width:46%;"><em>BIOBUZZ</em> Metrics &amp; Observations Tracked</th>
+        <th style="width:36%;">How It Guides Alliance Strategy</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Before</strong><br><em>(Pre-Match)</em></td>
+        <td>Team number, starting wall location (Backside vs. Garden), drivetrain style, and visible mechanisms (Hive shooter vs. Flower Nectar lift).</td>
+        <td>Matches our 4 Auto variants (Backside, Garden, or Park-Only) to avoid Auto collisions.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Auto</strong><br><em>(First 30s)</em></td>
+        <td>Leave (3 pts), pre-loaded Pollen launched, Auto Hive Tips (20 pts), and Auto Loading Zone Park (5 pts).</td>
+        <td>Identifies partners that reliably contribute toward the 16-pt <strong>Swarm RP</strong> and early Tips.</td>
+      </tr>
+      <tr>
+        <td><strong>3. TeleOp</strong><br><em>(2 Minutes)</em></td>
+        <td>Hive Tip cycle speed, shooting accuracy, defensive tendencies, and Flower Nectar placement during the final 60 seconds (Rule G410).</td>
+        <td>Because <em>The Pollenator 300</em> specializes in Hive Tips, pairing with a strong Flower Nectar scorer or fast second shooter maximizes total score.</td>
+      </tr>
+      <tr>
+        <td><strong>4. End</strong><br><em>(End Game)</em></td>
+        <td>TeleOp Loading Zone Park (5 pts), mechanical breakdowns/disconnects, penalty discipline, and pit/drive-team communication.</td>
+        <td>Ensures we pick dependable playoff partners (critical since there are no backup teams per Rule T703).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="two-col" style="margin-top:8px;">
+    <div class="photo-placeholder" style="min-height:2.35in;">
+      <strong>[VISUAL PLACEHOLDER &mdash; SCOUTING FORM]</strong>
+      <span>Insert a clean screenshot or sample excerpt of our 4-category (Before / Auto / TeleOp / End) scouting sheet showing real competition entries.</span>
+    </div>
+    <div class="todo-box" style="margin:0; display:flex; flex-direction:column; justify-content:space-between;">
+      <div>
+        <span class="todo-label">TEAM TO COMPLETE &mdash; ALLIANCE SELECTION CASE STUDY</span>
+        <h3 class="sub-heading" style="margin-top:6px;">How Scouting Guided Our Strategy</h3>
+        <p><code>[Add 1 concrete example from your Qualifier: e.g., &ldquo;At our Qualifier, our scouting data showed Team #XXXX consistently scored Nectar in Flowers during the final 60 seconds while we tipped the Hive X times&mdash;allowing us to coordinate our Backside Auto and maximize combined points.&rdquo;]</code></p>
+      </div>
+      <div style="border-top:1px dashed #d97706; padding-top:6px; font-size:9pt; color:#78350f;">
+        <strong>Competition Integrity Commitment:</strong> Team #8777 scouts respectfully in accordance with <em>Gracious Professionalism</em>&reg; and the <em>BIOBUZZ</em> Competition Integrity Contract (Section 1.5).
+      </div>
+    </div>
+  </div>
+
+  <div class="endnote">
+    Portfolio structure, technical audit, and editing assistance by FTC Team #8777 &mdash; The Goonies and AI tools (per <em>BIOBUZZ</em> Competition Manual Rule A201).
+  </div>
+
+  <div class="page-footer">
+    <span>The Goonies 8777</span>
+    <span>Page 11</span>
+    <span>2026-2027 Season</span>
+  </div>
+</div>
+
+</body>
+</html>
