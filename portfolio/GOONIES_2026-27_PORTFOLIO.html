@@ -413,7 +413,7 @@
   }
 
   code {
-    font-family: "DejaVu Sans Mono", "Liberation Mono", monospace;
+    font-family: "Liberation Mono", "Courier New", monospace;
     font-size: 8.8pt;
     background: #f3eff8;
     color: #3b1763;
@@ -736,7 +736,7 @@
     <div class="cover-toc-card">
       <div class="cover-toc-header">
         <h2>Table of Contents</h2>
-        <span>13 Content Pages &bull; Rule A201 Compliant</span>
+        <span>13 Content Pages</span>
       </div>
       <div class="toc-grid">
         <div class="toc-row"><div class="toc-left"><span class="toc-pg">1</span><span class="toc-title">The Goonies #8777: Overview &amp; Goals</span></div><span class="toc-award">Inspire / Connect</span></div>
@@ -758,7 +758,7 @@
 
     <div class="cover-footer">
       <div>The Goonies #8777 &bull; Brownstown Middle School</div>
-      <div>Cover Page (Rule A201.A)</div>
+      <div>Engineering Portfolio</div>
       <div>2026–2027 Season</div>
     </div>
   </div>
@@ -942,13 +942,13 @@
 
   <h2 class="section-heading">Kickoff Game Analysis &amp; &ldquo;Cheesy Points&rdquo; Board</h2>
   <p>This season, we started by watching the official animation video for <em>BIOBUZZ</em> so we could learn how the game functions and every task required to score points. Next, we made a <strong>&ldquo;Cheesy Points&rdquo; Board</strong> to decide what we did and did not want on our robot&mdash;categorizing features into <em>Must-Have Core Functions</em>, <em>Extra Aspects</em>, and <em>Do Not Do</em>.</p>
-  <p>For example, this season we decided to <strong>focus on shooting Pollen into the Hive</strong> and intentionally did not focus on placing Pollen and Nectar into the perimeter Flowers. We decided shooting Pollen was our highest-value priority because an efficient shooter earns <strong>20 points per Hive Tip</strong> and unlocks <strong>Pollinator 1 &amp; 2 Ranking Points</strong> at 4 and 7 Tips (Manual TU11 Tables 10-2 &amp; 10-3), whereas Nectar cannot enter the 21.5-inch-tall Flowers until the final 60 seconds (Rule G410). This tradeoff shaped our entire robot: we invested our mechanical and software budget into a fast intake, gravity transfer ramp, and precision frontspin shooter while omitting a tall Flower lift.</p>
+  <p>For example, this season we decided to <strong>focus on shooting Pollen into the Hive</strong> and intentionally did not focus on placing Pollen and Nectar into the perimeter Flowers. We decided shooting Pollen was our highest-value priority because an efficient shooter earns <strong>20 points per Hive Tip</strong> and unlocks <strong>Pollinator 1 &amp; 2 Ranking Points</strong> at 4 and 7 Tips, whereas Nectar cannot enter the 21.5-inch-tall Flowers until the final 60 seconds. This tradeoff shaped our entire robot: we invested our mechanical and software budget into a fast intake, gravity transfer ramp, and precision frontspin shooter while omitting a tall Flower lift.</p>
 
   <table>
     <thead>
       <tr>
         <th style="width:20%;">Scoring Task / Option</th>
-        <th style="width:27%;">Point &amp; RP Value (Tables 10-2 &amp; 10-3)</th>
+        <th style="width:27%;">Point &amp; RP Value</th>
         <th style="width:17%;">Complexity</th>
         <th style="width:18%;">Cycle / Match Impact</th>
         <th style="width:18%;">Decision</th>
@@ -964,7 +964,7 @@
       </tr>
       <tr>
         <td><strong>Flower Placement (Nectar/Pollen)</strong></td>
-        <td>5 pts Bottom Nectar + 2 pts/element in owned Flower (last 60s only, G410)</td>
+        <td>5 pts Bottom Nectar + 2 pts/element in owned Flower (last 60s only)</td>
         <td>High (21.5&quot; vertical lift/reach)</td>
         <td>Restricted to final 60s; adds weight &amp; slows cycles</td>
         <td><span class="tag-rejected">REJECTED</span><br>Hurts Hive speed</td>
@@ -1063,7 +1063,7 @@
         <circle cx="108" cy="92" r="11" fill="#a855f7" stroke="#3b1763" stroke-width="1.5"/>
         <text x="87" y="116" text-anchor="middle" fill="#18181b" font-size="8.5">3 Rubber-Band Gears</text>
         <text x="87" y="128" text-anchor="middle" fill="#4b5563" font-size="8">1 Motor (-0.9/+0.9)</text>
-        <text x="87" y="138" text-anchor="middle" fill="#4b5563" font-size="8">+ flower servo</text>
+        <text x="87" y="138" text-anchor="middle" fill="#4b5563" font-size="8">+ aux. intake servo</text>
 
         <!-- Arrow 1->2 -->
         <line x1="140" y1="95" x2="164" y2="95" stroke="#d97706" stroke-width="3"/>
@@ -1076,7 +1076,7 @@
         <circle cx="219" cy="92" r="10" fill="#facc15" stroke="#92400e" stroke-width="1.5"/>
         <circle cx="243" cy="92" r="10" fill="#facc15" stroke="#92400e" stroke-width="1.5"/>
         <rect x="262" y="76" width="8" height="32" rx="2" fill="#b91c1c"/>
-        <text x="230" y="117" text-anchor="middle" fill="#18181b" font-size="8.5">Max 4 Pollen (G407)</text>
+        <text x="230" y="117" text-anchor="middle" fill="#18181b" font-size="8.5">Max 4 Pollen Capacity</text>
         <text x="230" y="129" text-anchor="middle" fill="#4b5563" font-size="8">gate + kicker servos</text>
         <text x="230" y="139" text-anchor="middle" fill="#b91c1c" font-size="7.8" font-weight="700">Gate-Before-Kick Lock</text>
 
@@ -1108,46 +1108,46 @@
     </div>
   </div>
 
-  <h2 class="section-heading">Specifications &amp; Inspection Compliance (Rules R102, R105, R503, R701&ndash;R702)</h2>
+  <h2 class="section-heading">Robot Specifications &amp; Hardware Inventory</h2>
   <table>
     <thead>
       <tr>
-        <th style="width:24%;">System / Rule Check</th>
-        <th style="width:15%;">Count / Limit</th>
+        <th style="width:24%;">Subsystem / Component</th>
+        <th style="width:15%;">Count / Spec</th>
         <th style="width:61%;">Verified Configuration from Codebase &amp; Robot Build</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>Drivetrain Motors</strong> (R503)</td>
+        <td><strong>Drivetrain Motors</strong></td>
         <td><strong>4</strong> DC Motors</td>
         <td>4-wheel <strong>Mecanum</strong> (<code>leftFront</code> [REV], <code>leftBack</code>, <code>rightFront</code>, <code>rightBack</code> [FWD]; <code>manualBrakeMode = true</code>) &mdash; <strong>REV UltraPlanetary Motors</strong>, 20:1 gear ratio, 77 mm Mecanum wheels.</td>
       </tr>
       <tr>
-        <td><strong>Mechanism Motors</strong> (R503)</td>
-        <td><strong>2</strong> DC Motors<br><em>(6 / 8 total)</em></td>
+        <td><strong>Mechanism Motors</strong></td>
+        <td><strong>2</strong> DC Motors<br><em>(6 motors total)</em></td>
         <td><code>intake</code> (1 <strong>REV Core Hex Motor</strong>, <code>RUN_WITHOUT_ENCODER</code>) + <code>shooter</code> (1 <strong>REV UltraPlanetary Motor</strong>, 1:1 ratio, <code>DcMotorEx</code>, <code>FLOAT</code> zero-power behavior, 28 CPR encoder).</td>
       </tr>
       <tr>
-        <td><strong>Servos</strong> (R503)</td>
-        <td><strong>4</strong> Servos<br><em>(4 / 8 total)</em></td>
-        <td><strong>REV Smart Robot Servos</strong>: <code>flower</code> (<code>0.4</code>/<code>1.0</code>), <code>gate</code> (ramp gate: <code>0.7</code>/<code>0.0</code>), <code>kicker</code> (indexer: <code>1.0</code>/<code>0.0</code>), <code>hood</code> (shooter angle: <code>0.35</code>&ndash;<code>0.50</code>).</td>
+        <td><strong>Servos</strong></td>
+        <td><strong>4</strong> Servos</td>
+        <td><strong>REV Smart Robot Servos</strong>: <code>gate</code> (ramp gate: <code>0.7</code>/<code>0.0</code>), <code>kicker</code> (indexer: <code>1.0</code>/<code>0.0</code>), <code>hood</code> (shooter angle: <code>0.35</code>&ndash;<code>0.50</code>), and <code>flower</code> (intake auxiliary servo / legacy port name: <code>0.4</code>/<code>1.0</code>; no Flower lift).</td>
       </tr>
       <tr>
-        <td><strong>Control, Sensors &amp; LEDs</strong> (R701&ndash;R702)</td>
-        <td>100% Legal</td>
-        <td>REV Control Hub (<code>imu</code>: Logo UP, USB LEFT) + REV Expansion Hub, FTC SDK 12.0.0; <strong>goBILDA Pinpoint</strong> (<code>pinPoint</code>) + <strong>2&times; 4-Bar Pods</strong>; <strong>DFRobot HuskyLens</strong> I2C camera (R702 Ex. 5 legal); <strong>2&times; dual-color state LEDs</strong> (<code>red1/green1</code>, <code>red2/green2</code>).</td>
+        <td><strong>Control, Sensors &amp; LEDs</strong></td>
+        <td>2 Hubs +<br>Sensors/LEDs</td>
+        <td>REV Control Hub (<code>imu</code>: Logo UP, USB LEFT) + REV Expansion Hub, FTC SDK 12.0.0; <strong>goBILDA Pinpoint</strong> (<code>pinPoint</code>) + <strong>2&times; 4-Bar Pods</strong>; <strong>DFRobot HuskyLens</strong> I2C camera; <strong>2&times; dual-color state LEDs</strong> (<code>red1/green1</code>, <code>red2/green2</code>).</td>
       </tr>
       <tr>
-        <td><strong>Sizing Limits</strong> (R102 / R105)</td>
-        <td>&le;18&quot;&sup3; Start;<br>&le;18&times;24&times;29&quot; Exp.</td>
-        <td>Starting footprint: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> &nbsp;|&nbsp; Max expanded size: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> (zero expansion required)</td>
+        <td><strong>Robot Dimensions</strong></td>
+        <td>Compact<br>No Expansion</td>
+        <td>Starting footprint: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> &nbsp;|&nbsp; Max operating size: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> (zero expansion required)</td>
       </tr>
     </tbody>
   </table>
 
   <div class="callout-purple" style="margin-bottom:0;">
-    <div class="callout-title">Serviceability &amp; Pit Maintainability (Design Award)</div>
+    <div class="callout-title">Serviceability &amp; Pit Maintainability</div>
     To use our shop and pit time wisely, we <strong>widened the mounting holes on our intake brackets</strong> because tight screws originally took too long to install, <strong>zip-tied all wiring</strong> cleanly out of moving paths, and engineered modular 3D-printed shooter and bumper parts for rapid between-match swaps.
   </div>
 
@@ -1228,10 +1228,10 @@
   </ul>
 
   <div class="callout-purple" style="margin:4px 0 0 0; padding:5px 9px; font-size:9.6pt; line-height:1.33;">
-    <div class="callout-title" style="margin-bottom:2px;">Intake Control Constants &amp; Rule G407 Compliance (Max 4 Scoring Elements)</div>
+    <div class="callout-title" style="margin-bottom:2px;">Intake Control Constants &amp; 4-Element Capacity Control</div>
     <ul style="margin:0; padding-left:16px;">
       <li style="margin-bottom:2px;"><strong>Verified Motor &amp; Servo Control (<code>Intake.java</code>):</strong> Runs at <strong><code>-0.9</code> (90% inward power)</strong> in <code>Intake</code> state (<code>start()</code>), <code>0.0</code> stopped, and <strong><code>+0.9</code> (90% outward eject power)</strong> via <code>vomit()</code> on Operator <code>DPAD_DOWN</code>.</li>
-      <li style="margin-bottom:0;"><strong>Rule G407 Strategy:</strong> Because we do not use a ball-counting sensor, we enforce the 4-element limit through (1) physical 4-Pollen ramp capacity, (2) automatic intake shutoff whenever exiting <code>Intake</code> state (<code>BioBuzzRobot.handleState()</code>), and (3) instant <code>+0.9</code> power reverse ejection (<code>vomit()</code>) to immediately clear an accidental 5th element (matching Rule G407&rsquo;s guidance on momentary reversal).</li>
+      <li style="margin-bottom:0;"><strong>4-Pollen Capacity Management:</strong> Because we do not use a ball-counting sensor, we manage our 4-element capacity through (1) physical 4-Pollen ramp sizing, (2) automatic intake shutoff whenever exiting <code>Intake</code> state (<code>BioBuzzRobot.handleState()</code>), and (3) instant <code>+0.9</code> power reverse ejection (<code>vomit()</code>) to immediately clear an accidental 5th element.</li>
     </ul>
   </div>
 
@@ -1253,7 +1253,7 @@
   </div>
 
   <h2 class="section-heading" style="margin:5px 0 3px 0;">Rear-Mounted Frontspin Conversion &amp; Adjustable Hood</h2>
-  <p style="margin-bottom:4px;">Our shooting mechanism is the key factor in our robot scoring points, launching 2.8-inch Pollen into the upward-facing <strong>Hive Cell</strong> (20&quot; wide &times; 14&quot; tall opening sitting <strong>53.5&quot;&ndash;65.6&quot; above the tiles</strong>, tilted at 30&deg; per Manual Section 9.6.2). At our first competition, our original shooter imparted <strong>backspin</strong>&mdash;causing Pollen to strike the inside back wall of the Hive Cell and bounce right back out.</p>
+  <p style="margin-bottom:4px;">Our shooting mechanism is the key factor in our robot scoring points, launching 2.8-inch Pollen into the upward-facing <strong>Hive Cell</strong> (20&quot; wide &times; 14&quot; tall opening sitting <strong>53.5&quot;&ndash;65.6&quot; above the tiles</strong>, tilted at 30&deg;). At our first competition, our original shooter imparted <strong>backspin</strong>&mdash;causing Pollen to strike the inside back wall of the Hive Cell and bounce right back out.</p>
   <p style="margin-bottom:5px;">After moving the shooter to the <strong>backside of our robot</strong>, we <strong>cut off a section of the shooter hood</strong> and changed the flywheel spin direction relative to the ball path. Now our flywheels roll Pollen up and out a short ramp with an <strong>adjustable hood</strong> using <strong>frontspin</strong>, driving balls downward into the Hive basket so they stay inside and trigger consistent Hive Tips.</p>
 
   <!-- FIG 4: Frontspin vs Backspin Trajectory + FF+P Control Diagram -->
@@ -1334,7 +1334,7 @@
     <div class="figure-caption">FIG 4: Left &mdash; Frontspin hood geometry vs. prior backspin bounce-outs. Right &mdash; Custom software FF+P flywheel velocity loop.</div>
   </div>
 
-  <h2 class="section-heading" style="margin:6px 0 3px 0;">Flywheel Velocity Math &amp; Empirical Gain Tuning (Think Award 1.D)</h2>
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Flywheel Velocity Math &amp; Empirical Gain Tuning</h2>
   <p style="margin-bottom:4px;">Open-loop shooter power drops as battery voltage sags or right after a Pollen exits the wheel. Instead, we run a custom closed-loop <strong>Feedforward + Proportional</strong> controller in <code>Shooter.java</code> using <code>DcMotorEx.getVelocity()</code> and <code>ZeroPowerBehavior.FLOAT</code>. We built three dedicated tuner OpModes (<code>Shooter_kSTuner</code>, <code>Shooter_kVTuner</code>, <code>Shooter_kPTuner</code>) with adjustable step sizes from <code>0.01</code> down to <code>0.000001</code> to tune each gain systematically:</p>
 
   <div class="math-box" style="padding:5px 8px; margin:4px 0 5px 0;">
@@ -1360,9 +1360,10 @@
     </tbody>
   </table>
 
-  <div class="info-card" style="margin:4px 0 0 0; padding:5px 9px; font-size:9.3pt; line-height:1.3;">
-    <span class="info-label" style="margin-bottom:2px; margin-right:6px;">Verified Hardware &amp; Test Results</span>
-    <strong>Flywheel Diameter:</strong> 72 mm &nbsp;|&nbsp; <strong>Gear Ratio:</strong> 1:1 &nbsp;|&nbsp; <strong>Hood Launch Presets:</strong> 0.35 / 0.40 / 0.45 / 0.50 &nbsp;|&nbsp; <strong>Shot Accuracy (Before &rarr; After Hood Cut):</strong> <strong style="color:#15803d;">50% &rarr; 95%</strong>.
+  <div class="info-card" style="margin:4px 0 0 0; padding:5px 9px; font-size:9.3pt; line-height:1.36;">
+    <div><span class="info-label" style="margin-bottom:3px;">Verified Hardware &amp; Test Results</span></div>
+    <div><strong>Flywheel Diameter:</strong> 72 mm &nbsp;|&nbsp; <strong>Gear Ratio:</strong> 1:1 &nbsp;|&nbsp; <strong>Hood Launch Presets:</strong> 0.35 / 0.40 / 0.45 / 0.50</div>
+    <div><strong>Shot Accuracy (Before &rarr; After Hood Cut):</strong> <strong style="color:#15803d;">50% &rarr; 95%</strong></div>
   </div>
 
   <div class="page-footer">
@@ -1523,7 +1524,7 @@
   <div class="page-top-num">10</div>
   <div class="page-banner">
     <h1>Control Systems: Odometry, IMU &amp; TeleOp</h1>
-    <span class="award-badge">Control Award &bull; Section 6.3.7</span>
+    <span class="award-badge">Control</span>
   </div>
 
   <!-- FIG 5: Full Control Architecture Diagram -->
@@ -1568,7 +1569,7 @@
 
       <rect x="518" y="55" width="194" height="38" rx="6" fill="#f4eef9" stroke="#7b1fa2" stroke-width="1.6"/>
       <text x="615" y="71" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">Intake, Shooter &amp; 4 Servos</text>
-      <text x="615" y="85" text-anchor="middle" fill="#4b5563" font-size="8.3">intake, shooter | flower, gate, kicker, hood</text>
+      <text x="615" y="85" text-anchor="middle" fill="#4b5563" font-size="8.3">intake, shooter | gate, kicker, hood, aux</text>
 
       <rect x="518" y="102" width="194" height="38" rx="6" fill="#f4eef9" stroke="#7b1fa2" stroke-width="1.6"/>
       <text x="615" y="118" text-anchor="middle" fill="#3b1763" font-size="9.5" font-weight="800">2&times; Dual-Color State LEDs</text>
@@ -1577,7 +1578,7 @@
     <div class="figure-caption">FIG 5: Closed-loop sensor-to-actuator control architecture on <em>The Pollenator 300</em>.</div>
   </div>
 
-  <h2 class="section-heading">Control Systems Summary (Control Award Criteria 1.A&ndash;1.C)</h2>
+  <h2 class="section-heading">Control Systems Summary</h2>
   <table>
     <thead>
       <tr>
@@ -1599,7 +1600,7 @@
       </tr>
       <tr>
         <td><strong>TeleOp Vision Shoot-Lockout &amp; Manual Override</strong> (<code>OperatorController.java</code>)</td>
-        <td>Prevents blind shots when misaligned, avoiding wasted cycles and Rule G417 fouls on a downward Cell.</td>
+        <td>Prevents blind shots when misaligned, avoiding wasted cycles and penalties on a downward-facing Cell.</td>
         <td>Entering <code>Shooting</code> (<code>LB+A</code>) is <strong>blocked unless HuskyLens sees an alliance Hive tag</strong> (debounced across 2 misses at 50 ms polling). Holding <strong><code>LB + RB + A</code></strong> invokes <strong>Manual Override</strong> (<code>Shooting (OVERRIDE)</code> telemetry) if the camera is obstructed or fails.</td>
       </tr>
       <tr>
@@ -1639,11 +1640,11 @@
   <div class="page-top-num">11</div>
   <div class="page-banner">
     <h1>Vision &amp; 30-Second Autonomous Strategy</h1>
-    <span class="award-badge">Control Award &bull; Think Award</span>
+    <span class="award-badge">Control &bull; Think</span>
   </div>
 
   <h2 class="section-heading">DFRobot HuskyLens AprilTag Vision</h2>
-  <p>Another major upgrade we added after our first competition was mounting a <strong>DFRobot HuskyLens camera</strong> (I2C, <code>320 &times; 240</code>, <code>TAG_RECOGNITION</code> mode&mdash;explicitly legal under Manual Rule R702 Example 5) directly onto our shooting mechanism for both Autonomous and TeleOp. In Autonomous, the camera detects when a Hive tips via its bottom AprilTag clusters, automatically shooting 3&ndash;4 pre-loaded Pollen into the upward-facing Cell and immediately parking in the Loading Zone while leaving room for our alliance partner. In TeleOp, it prevents shooting unless our alliance&rsquo;s Hive AprilTags are detected (with our <code>LB + RB + A</code> override if the camera ever malfunctions), helping prevent Rule G417 penalties for hitting the wrong end of the Hive.</p>
+  <p>Another major upgrade we added after our first competition was mounting a <strong>DFRobot HuskyLens camera</strong> (I2C, <code>320 &times; 240</code>, <code>TAG_RECOGNITION</code> mode) directly onto our shooting mechanism for both Autonomous and TeleOp. In Autonomous, the camera detects when a Hive tips via its bottom AprilTag clusters, automatically shooting 3&ndash;4 pre-loaded Pollen into the upward-facing Cell and immediately parking in the Loading Zone while leaving room for our alliance partner. In TeleOp, it prevents shooting unless our alliance&rsquo;s Hive AprilTags are detected (with our <code>LB + RB + A</code> override if the camera ever malfunctions), helping prevent penalties from hitting the wrong end of the Hive.</p>
 
   <table>
     <thead>
@@ -1740,7 +1741,7 @@
 
   <div class="callout-purple" style="margin:4px 0 5px 0; padding:5px 9px; font-size:9.5pt; line-height:1.32;">
     <div class="callout-title" style="margin-bottom:2px;">Control Engineering Lesson Learned &mdash; Solving Vibration-Induced Camera Blur</div>
-    During testing of our Garden-Side Autonomous, we discovered that running the flywheel while scanning vibrated the HuskyLens enough to blur AprilTag readings. We fixed this by keeping the shooter <strong>off</strong> during the initial backup scan and adding a <strong>5.0-second settle wait</strong> (<code>SHOOTER_SETTLE_WAIT_MS = 5000</code>) after the 3-ball volley so both chassis vibration and the Hive pivot settle cleanly before deciding whether to launch the 4th ball. All Shoot &amp; Park Autos also use <code>preselectTeleOp</code> to queue the matching alliance TeleOp automatically (per Rule G305 best practice).
+    During testing of our Garden-Side Autonomous, we discovered that running the flywheel while scanning vibrated the HuskyLens enough to blur AprilTag readings. We fixed this by keeping the shooter <strong>off</strong> during the initial backup scan and adding a <strong>5.0-second settle wait</strong> (<code>SHOOTER_SETTLE_WAIT_MS = 5000</code>) after the 3-ball volley so both chassis vibration and the Hive pivot settle cleanly before deciding whether to launch the 4th ball. All Shoot &amp; Park Autos also use <code>preselectTeleOp</code> to queue the matching alliance TeleOp automatically.
   </div>
 
   <div class="two-col" style="margin-top:4px; gap:10px;">
@@ -1753,10 +1754,10 @@
       </ul>
     </div>
     <div class="info-card" style="margin:0; padding:5px 9px; font-size:9.2pt; line-height:1.3;">
-      <div><span class="info-label" style="margin-bottom:3px;">Next Control Improvements (Criterion 4)</span></div>
+      <div><span class="info-label" style="margin-bottom:3px;">Next Control Improvements</span></div>
       <ul style="margin:0; padding-left:15px;">
         <li style="margin-bottom:2px;">Replace timed Auto strafes with closed-loop <strong>Pedro Pathing odometry trajectories</strong>.</li>
-        <li style="margin-bottom:2px;">Add a <strong>beam-break/distance sensor</strong> on the ramp for automated Rule G407 Pollen counting.</li>
+        <li style="margin-bottom:2px;">Add a <strong>beam-break/distance sensor</strong> on the ramp for automated Pollen counting.</li>
         <li style="margin-bottom:0;">Use HuskyLens tag X-offset for automated <strong>heading alignment</strong> before firing.</li>
       </ul>
     </div>
@@ -1803,13 +1804,13 @@
       </tr>
       <tr>
         <td><strong>3. TeleOp</strong><br><em>(2 Minutes)</em></td>
-        <td>Hive Tip cycle speed, shooting accuracy, defensive tendencies, and Flower Nectar placement during the final 60 seconds (Rule G410).</td>
+        <td>Hive Tip cycle speed, shooting accuracy, defensive tendencies, and Flower Nectar placement during the final 60 seconds.</td>
         <td>Because <em>The Pollenator 300</em> specializes in Hive Tips, pairing with a strong Flower Nectar scorer or fast second shooter maximizes total score.</td>
       </tr>
       <tr>
         <td><strong>4. End</strong><br><em>(End Game)</em></td>
-        <td>TeleOp Loading Zone Park (5 pts), mechanical breakdowns/disconnects, penalty discipline, and pit/drive-team communication.</td>
-        <td>Ensures we pick dependable playoff partners (critical since there are no backup teams per Rule T703).</td>
+        <td>TeleOp Loading Zone Park (5 pts), mechanical breakdowns / disconnects, penalty discipline, and pit/drive-team communication.</td>
+        <td>Ensures we pick dependable playoff partners (critical since there are no playoff backup teams).</td>
       </tr>
     </tbody>
   </table>
@@ -1826,7 +1827,7 @@
         <p>We look for an alliance partner that can score at least <strong>75% of the Pollen</strong> it shoots to complement our Hive Tip output. For Autonomous, we prioritize partners with a consistent <strong>Auto Pre-Load Accuracy of at least 3.5 / 4 Pollen</strong> whose starting position pairs cleanly with our Backside Auto.</p>
       </div>
       <div style="border-top:1px solid var(--goonies-border); padding-top:8px; font-size:9pt; color:var(--goonies-purple-dark);">
-        <strong>Competition Integrity Commitment:</strong> Team #8777 scouts respectfully in accordance with <em>Gracious Professionalism</em>&reg; and the <em>BIOBUZZ</em> Competition Integrity Contract (Section 1.5).
+        <strong>Competition Integrity Commitment:</strong> Team #8777 scouts respectfully in accordance with <em>Gracious Professionalism</em>&reg; and fair, ethical competition.
       </div>
     </div>
   </div>
@@ -1899,7 +1900,7 @@
     <div class="figure-caption">FIG 7: Team #8777&rsquo;s 2026&ndash;2027 season plan &mdash; 2&times;/week practices (2 hrs) at WUE robotics shop, expanding to daily 2-hr sessions during competition weeks.</div>
   </div>
 
-  <h2 class="section-heading" style="margin:6px 0 3px 0;">Organizational &amp; Technical Risk Mitigation (Sustain 3 &amp; 4 &bull; Innovate 4)</h2>
+  <h2 class="section-heading" style="margin:6px 0 3px 0;">Organizational &amp; Technical Risk Mitigation</h2>
   <p style="margin-bottom:4px; font-size:9.6pt;">Because 2026&ndash;2027 is <strong>only the third year Team #8777 has included both 7th and 8th graders</strong>, we intentionally build both organizational continuity and technical resilience through <strong>multi-tiered student mentorship</strong> and engineered fail-safes:</p>
 
   <table class="compact-table" style="margin:3px 0 6px 0; font-size:9.1pt; line-height:1.25;">
@@ -1934,7 +1935,7 @@
     </tbody>
   </table>
 
-  <h2 class="section-heading" style="margin:6px 0 4px 0;">Outreach Media, Promotion &amp; Community Partners (Reach 4 &bull; Connect 2)</h2>
+  <h2 class="section-heading" style="margin:6px 0 4px 0;">Outreach Media, Promotion &amp; Community Partners</h2>
   <div class="two-col" style="margin-bottom:4px;">
     <div class="photo-card" style="height:100%;">
       <img src="photos/website-cover.jpg" alt="Screenshot of goonies8777.com showing Team 8777 mission, FRC 3604 feeder link, Sponsorship Packet PDF, and navigation" style="object-position: center top;">
@@ -1956,7 +1957,7 @@
   </div>
 
   <div class="endnote">
-    Portfolio content written by FTC Team #8777 &mdash; The Goonies; AI tools (Google Gemini / Antigravity) assisted with portfolio layout, structure, technical code audit, and editing (per <em>BIOBUZZ</em> Competition Manual Rule A201).
+    Portfolio content written by FTC Team #8777 &mdash; The Goonies; AI tools (Google Gemini / Antigravity) assisted with portfolio layout, structure, technical code audit, and editing.
   </div>
 
   <div class="page-footer">
