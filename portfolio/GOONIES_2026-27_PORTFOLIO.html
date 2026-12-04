@@ -515,25 +515,33 @@
     margin-bottom: 3px;
   }
 
-  .todo-box {
-    background: #fffdf5;
-    border: 1.5px dashed #d97706;
-    border-radius: 6px;
-    padding: 6px 10px;
+  .info-card {
+    background: #f8f5fc;
+    border: 1.5px solid var(--goonies-border);
+    border-radius: 7px;
+    padding: 7px 10px;
     margin: 5px 0 7px 0;
-    font-size: 9.6pt;
+    font-size: 9.5pt;
+    line-height: 1.34;
   }
 
-  .todo-label {
+  .info-label {
     display: inline-block;
-    background: #fef3c7;
-    color: #92400e;
+    background: var(--goonies-purple);
+    color: #ffffff;
     font-weight: 800;
-    font-size: 8.4pt;
-    padding: 1px 6px;
-    border-radius: 3px;
-    margin-bottom: 3px;
-    letter-spacing: 0.3px;
+    font-size: 8.1pt;
+    padding: 1.5px 7px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+    letter-spacing: 0.35px;
+    text-transform: uppercase;
+  }
+
+  .photo-card.contain img {
+    object-fit: contain;
+    background: #ffffff;
+    padding: 5px;
   }
 
   .photo-placeholder {
@@ -764,7 +772,7 @@
     <span class="award-badge">Inspire &bull; Connect &bull; Sustain</span>
   </div>
 
-  <p>Our team from <strong>Brownstown Middle School</strong> consists of <strong>10 student members, 2 coaches, and 4 high school student mentors</strong>. We are one of <strong>14 robotics teams</strong> in the Woodhaven-Brownstown School District and serve as the vital next step up from elementary <em>FIRST</em>&reg; LEGO&reg; League (FLL) toward our district&rsquo;s high school <em>FIRST</em>&reg; Robotics Competition (FRC) team. Our team motto is <strong>&ldquo;Never Say Die!&rdquo;</strong>&mdash;guiding our hands-on iteration, student-led problem solving, and <em>Gracious Professionalism</em>&reg; in everything we build and do.</p>
+  <p>Our team from <strong>Brownstown Middle School</strong> consists of <strong>11 student members, 2 coaches, and 5 high school student mentors</strong>. We are one of <strong>14 robotics teams</strong> in the Woodhaven-Brownstown School District and serve as the vital next step up from elementary <em>FIRST</em>&reg; LEGO&reg; League (FLL) toward our district&rsquo;s high school <em>FIRST</em>&reg; Robotics Competition (FRC) team. Our team motto is <strong>&ldquo;Never Say Die!&rdquo;</strong>&mdash;guiding our hands-on iteration, student-led problem solving, and <em>Gracious Professionalism</em>&reg; in everything we build and do.</p>
 
   <div class="stat-strip" style="margin:4px 0 6px 0;">
     <div class="stat-card" style="padding:4px 6px;"><div class="stat-val" style="font-size:12pt;">11</div><div class="stat-lbl">Middle School Members</div></div>
@@ -778,24 +786,24 @@
   <table class="roster-table" style="margin:4px 0 6px 0;">
     <thead>
       <tr>
-        <th style="width:20%;">Student (First, Init.)</th>
-        <th style="width:11%;">Grade</th>
+        <th style="width:18%;">Student (First, Init.)</th>
+        <th style="width:9%;">Grade</th>
         <th style="width:27%;">Primary Sub-Team / Role</th>
-        <th style="width:42%;">Key Season Responsibilities</th>
+        <th style="width:46%;">Key Season Responsibilities</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td><code>Chloe C.</code></td><td><code>8th</code></td><td><code>Mechanical / Drive Team</code></td><td><code>Intake / Shooter / Transfer / Operator</code></td></tr>
-      <tr><td><code>Peighton N.</code></td><td><code>7th</code></td><td><code>Business</code></td><td><code>Fundraising / Student Mentorship</code></td></tr>
-      <tr><td><code>Kelsey T.</code></td><td><code>8th</code></td><td><code>Business</code></td><td><code>Portfolio / 99H Grant</code></td></tr>
-      <tr><td><code>Kellan P.</code></td><td><code>8th</code></td><td><code>Strategy / 3D Printing</code></td><td><code>Scouting / Team Selection / Prototyping</code></td></tr>
-      <tr><td><code>Raphael O.</code></td><td><code>7th</code></td><td><code>3D Printing / Coding</code></td><td><code>LED Light Design / Camera Calibration / Control Systems</code></td></tr>
-      <tr><td><code>Nikol L.</code></td><td><code>7th</code></td><td><code>Business / Drive Team</code></td><td><code>Fundraising / Human Player</code></td></tr>
-      <tr><td><code>Austin L.</code></td><td><code>8th</code></td><td><code>Mechanical / Drive Team</code></td><td><code>Intake / Driver</code></td></tr>
-      <tr><td><code>Eva B.</code></td><td><code>7th</code></td><td><code>3D Printing / Mechanical</code></td><td><code>Intake Protection / Student Mentorship</code></td></tr>
-      <tr><td><code>Isabelle E.</code></td><td><code>7th</code></td><td><code>Business</code></td><td><code>Fundraising / Student Mentorship</code></td></tr>
-      <tr><td><code>Adrian P.</code></td><td><code>7th</code></td><td><code>Mechanical / Coding</code></td><td><code>Drive Train / Code Maintenance</code></td></tr>
-      <tr><td><code>Mason L.</code></td><td><code>8th</code></td><td><code>Business / Drive Team</code></td><td><code>Portfolio / 99H Grant / Drive Coach</code></td></tr>
+      <tr><td><strong>Chloe C.</strong></td><td>8th</td><td>Mechanical / Drive Team</td><td>Intake / Shooter / Transfer / Operator</td></tr>
+      <tr><td><strong>Peighton N.</strong></td><td>7th</td><td>Business</td><td>Fundraising / Student Mentorship</td></tr>
+      <tr><td><strong>Kelsey T.</strong></td><td>8th</td><td>Business</td><td>Portfolio / 99H Grant</td></tr>
+      <tr><td><strong>Kellan P.</strong></td><td>8th</td><td>Strategy / 3D Printing</td><td>Scouting / Team Selection / Prototyping</td></tr>
+      <tr><td><strong>Raphael O.</strong></td><td>7th</td><td>3D Printing / Coding</td><td>LED Light Design / Camera Calibration / Control Systems</td></tr>
+      <tr><td><strong>Nikol L.</strong></td><td>7th</td><td>Business / Drive Team</td><td>Fundraising / Human Player</td></tr>
+      <tr><td><strong>Austin L.</strong></td><td>8th</td><td>Mechanical / Drive Team</td><td>Intake / Driver</td></tr>
+      <tr><td><strong>Eva B.</strong></td><td>7th</td><td>3D Printing / Mechanical</td><td>Intake Protection / Student Mentorship</td></tr>
+      <tr><td><strong>Isabelle E.</strong></td><td>7th</td><td>Business</td><td>Fundraising / Student Mentorship</td></tr>
+      <tr><td><strong>Adrian P.</strong></td><td>7th</td><td>Mechanical / Coding</td><td>Drive Train / Code Maintenance</td></tr>
+      <tr><td><strong>Mason L.</strong></td><td>8th</td><td>Business / Drive Team</td><td>Portfolio / 99H Grant / Drive Coach</td></tr>
     </tbody>
   </table>
 
@@ -830,17 +838,17 @@
   <p>This project has helped us learn a lot about how the 99h grant works and learn more about how we can advocate for our team and many others across Michigan! With this project, our goal is to help educate more representatives and senators about what FTC is and how important it is to us, so they know what they&rsquo;re voting for when the time comes, and so more teams in Michigan get funding to participate in FTC seasons. <strong>We ended up receiving a message from Representative Laurie Pohutsky and had a meeting with her on November 17th.</strong> We talked about robotics and the 99h grant in this meeting. We are planning to expand on this campaign through further seasons and make a new list of representatives based on who was elected.</p>
 
   <div class="two-col" style="margin-bottom:8px;">
-    <div class="todo-box" style="margin:0;">
-      <span class="todo-label">ADVOCACY METRICS</span>
+    <div class="info-card" style="margin:0; display:flex; flex-direction:column; justify-content:center;">
+      <div><span class="info-label">Advocacy Metrics</span></div>
       <ul style="margin:3px 0 0 0; padding-left:16px;">
-        <li><strong>Legislators Contacted:</strong> <code>34</code> Senators &amp; <code>113</code> Representatives</li>
-        <li><strong>Responses Received:</strong> <code>2</code> legislative offices</li>
-        <li><strong>Meetings Held:</strong> 1 Zoom meeting with Rep. Laurie Pohutsky (Nov. 17)</li>
+        <li><strong>Legislators Contacted:</strong> <strong>34</strong> Senators &amp; <strong>113</strong> Representatives (147 total)</li>
+        <li><strong>Responses Received:</strong> <strong>2</strong> legislative offices</li>
+        <li><strong>Meetings Held:</strong> <strong>1</strong> Zoom meeting with Rep. Laurie Pohutsky (Nov. 17)</li>
       </ul>
     </div>
-    <div class="photo-placeholder" style="min-height:1.1in;">
-      <strong>[PHOTO PLACEHOLDER &mdash; NOV. 17 ZOOM MEETING]</strong>
-      <span>Insert screenshot from our Nov. 17 meeting with Rep. Laurie Pohutsky discussing FTC robotics &amp; Michigan Section 99h funding.</span>
+    <div class="photo-card" style="height:1.48in;">
+      <img src="photos/legislator-zoom.jpeg" alt="Zoom meeting with Rep. Laurie Pohutsky discussing FTC robotics and Michigan Section 99h grant funding" style="object-position: 78% 26%;">
+      <div class="photo-card-caption">Nov. 17 Zoom meeting with Rep. Laurie Pohutsky advocating for Michigan Section 99h robotics funding.</div>
     </div>
   </div>
 
@@ -849,17 +857,17 @@
   <p>Through this participation in our bootcamp, students gain more knowledge of the mechanical, business, and coding aspects of FTC. This bootcamp helps students see if robotics is for them and whether they want to continue. Another great aspect of our bootcamp is that we have a spike in interest in FTC, which helps the program in general. Students at our camp also learn the concept of <em>Gracious Professionalism</em>&reg;, which is a very useful skill when it comes to robotics. With our bootcamp, it matters to us because it gives more people the opportunity to try something new and make good memories. This camp solves our problem with not having high interest in robotics, which is key to growing <em>FIRST</em> in our district. With this aspect of our team, we have helped our community by getting more people involved in learning about STEM and robotics.</p>
 
   <div class="two-col">
-    <div class="todo-box" style="margin:0;">
-      <span class="todo-label">RECRUITMENT IMPACT</span>
+    <div class="info-card" style="margin:0; display:flex; flex-direction:column; justify-content:center;">
+      <div><span class="info-label">Recruitment Impact</span></div>
       <ul style="margin:3px 0 0 0; padding-left:16px;">
-        <li><strong>2026 Bootcamp Attendance:</strong> <code>30</code> 6th &amp; 7th graders participated</li>
-        <li><strong>Student Leaders:</strong> Mentored by <code>4</code> returning 7th-grade Goonies</li>
-        <li><strong>Conversion to FIRST:</strong> <code>5</code> attendees joined Team #8777 or other district FTC/FLL teams for 2026&ndash;2027</li>
+        <li><strong>2026 Bootcamp Attendance:</strong> <strong>30</strong> 6th &amp; 7th graders participated</li>
+        <li><strong>Student Leaders:</strong> Mentored by <strong>4</strong> returning 7th-grade Goonies</li>
+        <li><strong>Conversion to FIRST:</strong> <strong>5</strong> attendees joined Team #8777 or other district FTC/FLL teams for 2026&ndash;2027</li>
       </ul>
     </div>
-    <div class="photo-placeholder" style="min-height:1.3in;">
-      <strong>[PHOTO PLACEHOLDER &mdash; FTC BOOTCAMP]</strong>
-      <span>Insert action photo of 6th/7th graders building or competing at the Goonies FTC Training Bootcamp + thumbnail of promotional flyer.</span>
+    <div class="photo-card" style="height:1.54in;">
+      <img src="photos/GooniesCamp.jpg" alt="Simplified student-built Mecanum robots competing on the practice field during Goonies FTC Training Bootcamp" style="object-position: center 30%;">
+      <div class="photo-card-caption">Goonies FTC Training Bootcamp: 6th &amp; 7th graders competing with simplified robots they built.</div>
     </div>
   </div>
 
@@ -902,14 +910,14 @@
   <p>Every year, we attend one of our <strong>School Board meetings</strong> alongside our high school robotics team to present our season accomplishments, share future plans, and advocate for sustained district funding. We are scheduled to present at the district-wide board meeting on <strong>December 8th</strong>.</p>
 
   <div class="two-col" style="margin-top:4px;">
-    <div class="todo-box" style="margin:0;">
-      <span class="todo-label">PROJECT TRACKING</span>
-      <p style="margin:2px 0 0 0;"><strong>How We Measure &amp; Track Progress:</strong> <code>Weekly build &amp; outreach checklist for the 99H Grant, shared fundraiser tracker spreadsheet, Daily Standups</code></p>
+    <div class="info-card" style="margin:0;">
+      <div><span class="info-label">Project Tracking</span></div>
+      <p style="margin:2px 0 0 0;"><strong>How We Measure &amp; Track Progress:</strong> Weekly build &amp; outreach checklist for the 99h Grant campaign, shared fundraiser tracker spreadsheet, and daily shop standups.</p>
     </div>
-    <div class="todo-box" style="margin:0;">
-      <span class="todo-label">2026&ndash;2027 BUDGET SNAPSHOT</span>
-      <p style="margin:2px 0 0 0;"><strong>Income:</strong> $800 Raffle + $200 Donation $3000 District/School = <strong><code>$4000</code></strong><br>
-      <strong>Expenses:</strong> <code>$972.00 (Registration/Field Kit)</code> + <code>$740.00 (Parts/Filament)</code> + <code>$405(Qualifiers/Food)</code> = <strong><code>$2,117.00</code></strong></p>
+    <div class="info-card" style="margin:0;">
+      <div><span class="info-label">2026&ndash;2027 Budget Snapshot</span></div>
+      <p style="margin:2px 0 0 0;"><strong>Income:</strong> $800 Raffle + $200 Donation + $3,000 District/School = <strong>$4,000.00</strong><br>
+      <strong>Expenses:</strong> $972.00 (Registration/Field Kit) + $740.00 (Parts/Filament) + $405.00 (Qualifiers/Food) = <strong>$2,117.00</strong></p>
     </div>
   </div>
 
@@ -949,7 +957,7 @@
         <td><strong>Hive Launching (Pollen)</strong></td>
         <td>20 pts/Tip (Auto &amp; TeleOp) + 2 pts/ball left in Cell; Pollinator RPs at 4 &amp; 7 Tips</td>
         <td>Medium (Intake + Ramp + Shooter)</td>
-        <td>0.5s spin-up + 1.0s/ball in Auto (4.5s for 4 balls); <code>[TeleOp cycle]</code></td>
+        <td>0.5s spin-up + 1.0s/ball in Auto (4.5s for 4 balls); rapid Hive Tip cycles in TeleOp</td>
         <td><span class="tag-selected">SELECTED</span><br>Highest pts &amp; RP/sec</td>
       </tr>
       <tr>
@@ -1028,7 +1036,7 @@
     <span class="award-badge">Design &bull; Innovate</span>
   </div>
 
-  <p>This year, our robot has taken a major step up. We noticed that last year&rsquo;s game was fairly similar to <em>BIOBUZZ</em>, but last year our intake was not as efficient as it could be and shooting balls took more time than we wanted. That lesson inspired us to design this year's intake and shooting mechanism into a streamlined, <strong>front-to-back single-flow architecture</strong> so <em>The Pollenator 300</em> is faster, more precise, and more productive in scoring points. Guided by our returning members and lessons from our first competition, we refined every subsystem for reliability and quick pit serviceability.</p>
+  <p>This year, our robot has taken a major step up. We noticed that last year&rsquo;s game was fairly similar to <em>BIOBUZZ</em>, but last year our intake was not as efficient as it could be and shooting balls took more time than we wanted. That lesson inspired us to design this year&rsquo;s intake and shooting mechanism into a streamlined, <strong>front-to-back single-flow architecture</strong> so <em>The Pollenator 300</em> is faster, more precise, and more productive in scoring points. Guided by our returning members and lessons from our first competition, we refined every subsystem for reliability and quick pit serviceability.</p>
 
   <!-- FIG 2: Single-Flow Robot Schematic + Hero Photo Placeholder -->
   <div class="two-col-wide-left" style="margin-bottom:6px;">
@@ -1111,27 +1119,27 @@
       <tr>
         <td><strong>Drivetrain Motors</strong> (R503)</td>
         <td><strong>4</strong> DC Motors</td>
-        <td>4-wheel <strong>Mecanum</strong> (<code>leftFront</code> [REV], <code>leftBack</code>, <code>rightFront</code>, <code>rightBack</code> [FWD]; <code>manualBrakeMode = true</code>). <code>REV Ultra Planetary Motors, 20:1 gear ratio &amp; 77mm wheel dia.]</code></td>
+        <td>4-wheel <strong>Mecanum</strong> (<code>leftFront</code> [REV], <code>leftBack</code>, <code>rightFront</code>, <code>rightBack</code> [FWD]; <code>manualBrakeMode = true</code>) &mdash; <strong>REV UltraPlanetary Motors</strong>, 20:1 gear ratio, 77 mm Mecanum wheels.</td>
       </tr>
       <tr>
         <td><strong>Mechanism Motors</strong> (R503)</td>
         <td><strong>2</strong> DC Motors<br><em>(6 / 8 total)</em></td>
-        <td><code>intake</code> (1 DC motor, <code>RUN_WITHOUT_ENCODER</code>) + <code>shooter</code> (1 <code>DcMotorEx</code>, <code>FLOAT</code> zero-power behavior, 28 CPR encoder, 1:1 ratio in code). <code>REV Ultra Planetary Motor 1:1 gear ratio, REV Core HEX Motor</code></td>
+        <td><code>intake</code> (1 <strong>REV Core Hex Motor</strong>, <code>RUN_WITHOUT_ENCODER</code>) + <code>shooter</code> (1 <strong>REV UltraPlanetary Motor</strong>, 1:1 ratio, <code>DcMotorEx</code>, <code>FLOAT</code> zero-power behavior, 28 CPR encoder).</td>
       </tr>
       <tr>
         <td><strong>Servos</strong> (R503)</td>
         <td><strong>4</strong> Servos<br><em>(4 / 8 total)</em></td>
-        <td><code>flower</code> (intake servo: <code>0.4</code>/<code>1.0</code>), <code>gate</code> (ramp gate: <code>0.7</code>/<code>0.0</code>), <code>kicker</code> (indexer: <code>1.0</code>/<code>0.0</code>), <code>hood</code> (shooter angle: <code>0.35</code>&ndash;<code>0.50</code>). <code>REV Smart Servos</code></td>
+        <td><strong>REV Smart Robot Servos</strong>: <code>flower</code> (<code>0.4</code>/<code>1.0</code>), <code>gate</code> (ramp gate: <code>0.7</code>/<code>0.0</code>), <code>kicker</code> (indexer: <code>1.0</code>/<code>0.0</code>), <code>hood</code> (shooter angle: <code>0.35</code>&ndash;<code>0.50</code>).</td>
       </tr>
       <tr>
         <td><strong>Control, Sensors &amp; LEDs</strong> (R701&ndash;R702)</td>
         <td>100% Legal</td>
-        <td>REV Control Hub (<code>imu</code>: Logo UP, USB LEFT) + <code>Expansion Hub</code>, FTC SDK 12.0.0; <strong>goBILDA Pinpoint</strong> (<code>pinPoint</code>) + <strong>2&times; 4-Bar Pods</strong>; <strong>DFRobot HuskyLens</strong> I2C camera (R702 Ex. 5 legal); <strong>2&times; dual-color state LEDs</strong> (<code>red1/green1</code>, <code>red2/green2</code>).</td>
+        <td>REV Control Hub (<code>imu</code>: Logo UP, USB LEFT) + REV Expansion Hub, FTC SDK 12.0.0; <strong>goBILDA Pinpoint</strong> (<code>pinPoint</code>) + <strong>2&times; 4-Bar Pods</strong>; <strong>DFRobot HuskyLens</strong> I2C camera (R702 Ex. 5 legal); <strong>2&times; dual-color state LEDs</strong> (<code>red1/green1</code>, <code>red2/green2</code>).</td>
       </tr>
       <tr>
         <td><strong>Sizing Limits</strong> (R102 / R105)</td>
         <td>&le;18&quot;&sup3; Start;<br>&le;18&times;24&times;29&quot; Exp.</td>
-        <td>Starting footprint: <code>17.5 in &times; 16.5 in &times; 16.75 in</code> &nbsp;|&nbsp; Max expanded size: <code>17.5 in &times; 16.5 in &times; 16.75 in</code></td>
+        <td>Starting footprint: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> &nbsp;|&nbsp; Max expanded size: <strong>17.5&quot; &times; 16.5&quot; &times; 16.75&quot;</strong> (zero expansion required)</td>
       </tr>
     </tbody>
   </table>
@@ -1221,7 +1229,7 @@
     <div class="callout-title" style="margin-bottom:2px;">Intake Control Constants &amp; Rule G407 Compliance (Max 4 Scoring Elements)</div>
     <ul style="margin:0; padding-left:16px;">
       <li style="margin-bottom:2px;"><strong>Verified Motor &amp; Servo Control (<code>Intake.java</code>):</strong> Runs at <strong><code>-0.9</code> (90% inward power)</strong> in <code>Intake</code> state (<code>start()</code>), <code>0.0</code> stopped, and <strong><code>+0.9</code> (90% outward eject power)</strong> via <code>vomit()</code> on Operator <code>DPAD_DOWN</code>.</li>
-      <li style="margin-bottom:0;"><strong>Rule G407 Strategy:</strong> Because we do not use a ball-counting sensor, we enforce the 4-element limit through (1) physical ramp capacity (<code>[Confirm max 4 Pollen capacity]</code>), (2) automatic intake shutoff whenever exiting <code>Intake</code> state (<code>BioBuzzRobot.handleState()</code>), and (3) instant <code>+0.9</code> power reverse ejection (<code>vomit()</code>) to immediately clear an accidental 5th element (matching Rule G407&rsquo;s guidance on momentary reversal).</li>
+      <li style="margin-bottom:0;"><strong>Rule G407 Strategy:</strong> Because we do not use a ball-counting sensor, we enforce the 4-element limit through (1) physical 4-Pollen ramp capacity, (2) automatic intake shutoff whenever exiting <code>Intake</code> state (<code>BioBuzzRobot.handleState()</code>), and (3) instant <code>+0.9</code> power reverse ejection (<code>vomit()</code>) to immediately clear an accidental 5th element (matching Rule G407&rsquo;s guidance on momentary reversal).</li>
     </ul>
   </div>
 
@@ -1350,8 +1358,9 @@
     </tbody>
   </table>
 
-  <div class="todo-box" style="margin:4px 0 0 0; padding:5px 8px; font-size:9.4pt; line-height:1.3;">
-    Flywheel wheel diameter: <code>72 mm</code> &nbsp;|&nbsp; gear ratio: <code>1:1</code> &nbsp;|&nbsp; Physical hood launch presets 0.35 / 0.40 / 0.45 / 0.50 &nbsp;|&nbsp; Shot accuracy before vs. after hood cut: <code>50% &rarr; 95%</code>.
+  <div class="info-card" style="margin:4px 0 0 0; padding:5px 9px; font-size:9.3pt; line-height:1.3;">
+    <span class="info-label" style="margin-bottom:2px; margin-right:6px;">Verified Hardware &amp; Test Results</span>
+    <strong>Flywheel Diameter:</strong> 72 mm &nbsp;|&nbsp; <strong>Gear Ratio:</strong> 1:1 &nbsp;|&nbsp; <strong>Hood Launch Presets:</strong> 0.35 / 0.40 / 0.45 / 0.50 &nbsp;|&nbsp; <strong>Shot Accuracy (Before &rarr; After Hood Cut):</strong> <strong style="color:#15803d;">50% &rarr; 95%</strong>.
   </div>
 
   <div class="page-footer">
@@ -1388,17 +1397,17 @@
       <tr>
         <td><strong>Shooting Mechanism Housings &amp; Hood Guides</strong></td>
         <td>Forms the core structural geometry of our rear shooter and adjustable hood, enabling fast post-competition iteration when converting from backspin to frontspin.</td>
-        <td><code>Filament: PETG, 15% infill, 2 wall loops</code></td>
+        <td>PETG filament, 15% infill, 2 wall loops</td>
       </tr>
       <tr>
         <td><strong>Protective Chassis Bumpers</strong></td>
         <td>Shields our Mecanum frame and electronics during high-contact <em>BIOBUZZ</em> matches while providing clean, snag-free perimeter protection.</td>
-        <td><code>Filament: PETG, 15% infill, 3.5mm mounting holes</code></td>
+        <td>PETG filament, 15% infill, 3.5 mm mounting holes</td>
       </tr>
       <tr>
         <td><strong>Intake Alignment Parts &amp; Custom Engravings</strong></td>
         <td>Custom spacers and mounts keep our 3-gear intake aligned; engraved plates and tags add team identity and modular pit replacements.</td>
-        <td><code>Filament: PETG, 15% infill, 2 wall loops, 3.5mm mounting holes</code></td>
+        <td>PETG filament, 15% infill, 2 wall loops, 3.5 mm mounting holes</td>
       </tr>
     </tbody>
   </table>
@@ -1414,16 +1423,16 @@
       <div class="photo-card-caption">3D-printed purple armor panels, bumpers &amp; glowing LED diffuser in match play.</div>
     </div>
     <div class="photo-card" style="height:2.18in;">
-      <img src="photos/3d-printers.jpg" alt="Students fabricating polycarbonate on bandsaw beside Creality 3D printer and Creality CFS multi-filament unit" style="object-position: 100% 58%;">
-      <div class="photo-card-caption">Shop fabrication beside our Creality 3D printer &amp; CFS multi-filament system.</div>
+      <img src="photos/3d-printers.jpg" alt="Creality Hi 3D printer, Creality CFS multi-filament system, and Creality Space Pi filament dryer in the Goonies workshop" style="object-position: 45% 48%;">
+      <div class="photo-card-caption">Our 3D printing station: Creality Hi printer, Creality CFS &amp; Space Pi filament dryer.</div>
     </div>
   </div>
 
-  <div class="todo-box" style="margin-bottom:0;">
-    <span class="todo-label">CAD &amp; PRINTER SPECS</span>
-    <strong>CAD Software Used:</strong> <code>FreeCAD</code> &nbsp;|&nbsp;
-    <strong>3D Printer Model(s):</strong> Creality Hi 3D Printer + Creality CFS <code></code> &nbsp;|&nbsp;
-    <strong>Design Iteration Count:</strong> <code>3 hood revisions printed : 2 Ramp revisions printed : 2 intake revisions printed : 1 different flywheel mount designs</code>
+  <div class="info-card" style="margin-bottom:0;">
+    <span class="info-label" style="margin-right:6px; margin-bottom:2px;">CAD &amp; Printer Specs</span>
+    <strong>CAD Software:</strong> FreeCAD &nbsp;|&nbsp;
+    <strong>3D Printer:</strong> Creality Hi + Creality CFS &nbsp;|&nbsp;
+    <strong>Design Iterations:</strong> 3 hood revisions, 2 ramp revisions, 2 intake revisions &amp; 1 flywheel mount design.
   </div>
 
   <div class="page-footer">
@@ -1660,9 +1669,9 @@
     During testing of our Garden-Side Autonomous, we discovered that running the flywheel while scanning vibrated the HuskyLens enough to blur AprilTag readings. We fixed this by keeping the shooter <strong>off</strong> during the initial backup scan and adding a <strong>5.0-second settle wait</strong> (<code>SHOOTER_SETTLE_WAIT_MS = 5000</code>) after the 3-ball volley so both chassis vibration and the Hive pivot settle cleanly before deciding whether to launch the 4th ball. All Shoot &amp; Park Autos also use <code>preselectTeleOp</code> to queue the matching alliance TeleOp automatically (per Rule G305 best practice).
   </div>
 
-  <div class="todo-box" style="margin-bottom:0;">
-    <span class="todo-label">RELIABILITY DATA</span>
-    <strong>Auto Pre-Load Accuracy:</strong> <code>3.7/4 Pollen avg</code> &nbsp;|&nbsp; <strong>Auto Park Rate:</strong> <code>100%</code> &nbsp;|&nbsp; <strong>TeleOp Bump-Recovery Consistency:</strong> <code>100%</code>
+  <div class="info-card" style="margin-bottom:0; padding:6px 10px;">
+    <span class="info-label" style="margin-right:6px; margin-bottom:0;">Reliability Data</span>
+    <strong>Auto Pre-Load Accuracy:</strong> 3.7 / 4 Pollen avg &nbsp;|&nbsp; <strong>Auto Park Rate:</strong> 100% &nbsp;|&nbsp; <strong>TeleOp Bump-Recovery:</strong> 100%
   </div>
 
   <div class="page-footer">
@@ -1718,17 +1727,17 @@
   </table>
 
   <div class="two-col" style="margin-top:8px;">
-    <div class="photo-placeholder" style="min-height:2.35in;">
-      <strong>[VISUAL PLACEHOLDER &mdash; SCOUTING FORM]</strong>
-      <span>Insert a clean screenshot or sample excerpt of our 4-category (Before / Auto / TeleOp / End) scouting sheet showing real competition entries.</span>
+    <div class="photo-card contain" style="height:3.18in;">
+      <img src="photos/scouting.jpg" alt="Team 8777 four-category BIOBUZZ scouting form covering Before, Auto, TeleOp, and End Game">
+      <div class="photo-card-caption">Team #8777&rsquo;s 4-category <em>BIOBUZZ</em> scouting sheet (Before, Auto, TeleOp &amp; End Game).</div>
     </div>
-    <div class="todo-box" style="margin:0; display:flex; flex-direction:column; justify-content:space-between;">
+    <div class="info-card" style="margin:0; padding:10px 12px; display:flex; flex-direction:column; justify-content:space-between;">
       <div>
-        <span class="todo-label">ALLIANCE SELECTION CASE STUDY</span>
-        <h3 class="sub-heading" style="margin-top:6px;">How Strategy Guided our Scouting</h3>
-        <p><code>We are looking for a robot that can score 75% of the pollen it shoots to complement our strengths. For Autonomous, we are looking for a robot that has a consistent Auto Pre-Load Accuracy of at least 3.5/4 Pollen that will work with our Backside Auto.</code></p>
+        <div><span class="info-label">Alliance Selection Case Study</span></div>
+        <h3 class="sub-heading" style="margin-top:6px;">How Strategy Guided Our Scouting</h3>
+        <p>We look for an alliance partner that can score at least <strong>75% of the Pollen</strong> it shoots to complement our Hive Tip output. For Autonomous, we prioritize partners with a consistent <strong>Auto Pre-Load Accuracy of at least 3.5 / 4 Pollen</strong> whose starting position pairs cleanly with our Backside Auto.</p>
       </div>
-      <div style="border-top:1px dashed #d97706; padding-top:6px; font-size:9pt; color:#78350f;">
+      <div style="border-top:1px solid var(--goonies-border); padding-top:8px; font-size:9pt; color:var(--goonies-purple-dark);">
         <strong>Competition Integrity Commitment:</strong> Team #8777 scouts respectfully in accordance with <em>Gracious Professionalism</em>&reg; and the <em>BIOBUZZ</em> Competition Integrity Contract (Section 1.5).
       </div>
     </div>
