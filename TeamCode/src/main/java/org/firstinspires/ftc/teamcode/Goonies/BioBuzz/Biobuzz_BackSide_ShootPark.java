@@ -133,7 +133,7 @@ public abstract class Biobuzz_BackSide_ShootPark extends LinearOpMode {
             sleep(CameraConstants.CAMERA_POLL_INTERVAL_MS);
         }
 
-        return null;
+        return 0;
     }
 
     private void shootFourBalls(int detectedTagId) {

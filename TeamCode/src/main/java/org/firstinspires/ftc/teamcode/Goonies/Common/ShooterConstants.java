@@ -1,7 +1,7 @@
 package org.firstinspires.ftc.teamcode.Goonies.Common;
 
 public class ShooterConstants {
-    public static double TARGET_RPM = 3700;
+    public static double TARGET_RPM = 3600;
     public static double AUTO_RPM = 3300;
     public static double POSITION_1 = 0.35;
     public static double POSITION_2 = 0.40;

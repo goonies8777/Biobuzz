@@ -81,8 +81,8 @@ public abstract class Biobuzz_GardenSide_ShootPark extends LinearOpMode {
             // Verify garden-side Hive tag cleanly before spinning up.
             Integer initialTagId = confirmHiveTag(camera, alliance, targetTagIds, TAG_CHECK_TIMEOUT_SECONDS);
 
-            if (initialTagId != null && opModeIsActive()) {
-                shootBalls(FIRST_VOLLEY_BALL_COUNT, initialTagId);
+            if (opModeIsActive()) {
+                shootBalls(FIRST_VOLLEY_BALL_COUNT, 0);
 
                 // Stop shooter and wait 2 seconds for vibration to settle before checking the tag again.
                 if (opModeIsActive()) {
